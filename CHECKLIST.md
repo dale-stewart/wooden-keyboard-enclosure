@@ -55,34 +55,35 @@ For one opening of each type (matching the keycap list above):
 - [ ] Measure the frame's height above the table at each row, at the left end, middle and right end (the wave curve).
 - [ ] Measure how far a key travels, from rest to bottomed out.
 
-## 4. Internals
+## 4. Where the top shell meets the bottom shell
 
-- [ ] Trace or scan the membrane at full size, with all holes marked.
-- [ ] Trace or scan the rubber dome sheet at full size, with all holes marked.
-- [ ] Trace or scan the PCB at full size, with all holes marked.
+The plastic bottom shell stays, so the wood top must fit it exactly.
+
+- [ ] Trace or scan the bottom shell's top edge (the mating perimeter) at full size, including any lip or step.
+- [ ] Mark every screw hole and screw boss on the tracing, measured from a fixed corner.
+- [ ] Measure each boss's height above the bottom shell floor.
+- [ ] Note the original screws: count, length, and thread size (or photograph one next to a ruler).
+- [ ] Find any snap clips or catches on the bottom shell; photograph and measure their positions and shape.
+- [ ] Photograph the assembled keyboard's front, back and both ends at table level, showing the line where the two shells meet.
+- [ ] Measure the height of that joint line above the table at each corner and the middle of each edge.
+
+## 5. Inside the top shell
+
 - [ ] Measure the membrane's thickness.
 - [ ] Measure the dome sheet's thickness.
-- [ ] Measure the PCB's thickness, and the height of its tallest component.
+- [ ] Measure the height of the PCB's tallest component above the bottom shell floor.
+- [ ] Photograph and measure where the original top shell's underside presses on the dome sheet and membrane (ribs, posts, flat areas).
 - [ ] Measure the clearance between each key's stem tip and the top of its dome when the key is at rest.
 - [ ] Photograph and measure any pins or posts that locate the dome sheet.
-- [ ] Battery compartment: note the cell type, then photograph and measure the contacts and how they are mounted.
-- [ ] Status lights (Easy-Switch 1/2/3, caps lock, battery): record their positions and sizes.
-- [ ] Power switch: record its position and size.
-- [ ] Receiver storage slot: record its position and size.
+- [ ] Status lights (Easy-Switch 1/2/3, caps lock, battery): record their positions and sizes, since the wood will need light windows.
+- [ ] Power switch: record its position, and whether it is reached through the top shell.
 
-## 5. Case and palm rest
+## 6. Palm rest
 
-- [ ] Photograph the front, back and both ends of the top case half, camera at table level.
-- [ ] Photograph the front, back and both ends of the bottom case half, camera at table level.
-- [ ] Photograph the front, back and both ends of the palm rest, camera at table level.
-- [ ] Measure the overall length and width.
-- [ ] Measure the height at each corner.
-- [ ] Photograph the palm rest's underside and how it attaches.
+- [ ] Photograph the palm rest's underside and how it attaches, and note whether it attaches to the top or the bottom shell.
 - [ ] Measure the palm rest's thickness at the front and back, and the height where it meets the keyboard.
-- [ ] Decide whether to reuse the plastic tilt legs or build the tilt into the wooden case.
-- [ ] Retake `01-bottom-case-exterior.jpg` (the current one is blurry).
 
-## 6. Tooling
+## 7. Tooling
 
 - [ ] Check that a 1/8" collet is available for the iQ's spindle.
 - [ ] Buy the bits listed in [README.md](README.md#bits-to-buy).

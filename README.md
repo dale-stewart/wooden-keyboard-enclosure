@@ -1,13 +1,21 @@
 # Wooden Keyboard Enclosure
 
-A walnut replacement enclosure for a Logitech wave-style keyboard (K850 / MK850 type), carved on a Laguna iQ CNC router.
+A walnut replacement top shell for a Logitech wave-style keyboard (K850 / MK850 type), carved on a Laguna iQ CNC router.
 
 ## Goals
 
-- Replace the plastic upper and lower case with walnut.
-- Keep the original electronics: membrane, rubber dome sheet, PCB, battery contacts and keycaps.
-- Keep the original palm rest.
-- Make the key-frame in wood too. In the original it is molded into the upper shell and guides the keycaps.
+- Replace the plastic top shell with walnut.
+- Keep the original plastic bottom shell, with the electronics, battery holder, tilt legs and feet in it.
+- Keep the original keycaps and palm rest.
+- Make the key-frame in wood too. In the original it is molded into the top shell and guides the keycaps.
+
+## Decisions
+
+| Date | Decision | Reason |
+|---|---|---|
+| 2026-12-18 | Recreate the key-frame in wood as part of the top shell. | The key-frame is molded into the original top shell, and the goal is a wooden top. |
+| 2026-12-18 | Use walnut. | Chosen material. Tooling is not a constraint; bits will be bought as needed. |
+| 2026-12-19 | Keep the plastic bottom shell; make only the top shell in wood. | The electronics stay in place, and the battery holder, battery door, tilt legs and feet keep working as they did before. |
 
 ## Photos
 
@@ -21,7 +29,7 @@ All photos are taken from directly above on a cutting mat with an inch ruler.
 | `04-assembled-top-with-keys.jpg` | Assembled keyboard from above, keycaps and palm rest in place. |
 | `05-palm-rest.jpg` | Palm rest pad on its own. |
 
-Overall size is roughly 18" × 8", so the case fits on the iQ bed in one piece.
+Overall size is roughly 18" × 8", so the top shell fits on the iQ bed in one piece.
 
 ## How the keys work
 
@@ -36,7 +44,7 @@ Overall size is roughly 18" × 8", so the case fits on the iQ bed in one piece.
   - **Machine both sides:** cut the openings from the top, flip the board onto alignment pins, and pocket the underside so the ledge is left behind.
   - **Laminate two layers:** a thin top plate has the tight openings and forms the ledge, and a thicker layer underneath has larger openings that give the clips room.
 - **Inside corners** are rounded to match the radius of the bit that cuts them. Key openings need small bits, or extra relief cut into the corners.
-- **The original case's snap clips and hollow screw bosses won't be copied.** The wood parts will be held together with screws and brass threaded inserts.
+- **The original top shell's snap clips and hollow screw bosses won't be copied.** The wood top shell fastens to the plastic bottom shell with the original screws, driven up through the bottom shell into brass threaded inserts in the wood, at the same positions as the original bosses. Any snap clips on the bottom shell will need matching catches or clearance pockets in the wood.
 - **The wave-shaped top surface** will be carved in 3D with ball-end bits.
 
 ### Walnut considerations
@@ -44,10 +52,11 @@ Overall size is roughly 18" × 8", so the case fits on the iQ bed in one piece.
 - **Wood movement:** expect up to about 1/16" of seasonal change across the ~8" depth.
   - Run the grain along the length of the keyboard.
   - Use quartersawn stock if possible.
-  - Make the screw holes across the width slots instead of round holes.
+  - The plastic bottom shell doesn't move, but the walnut top does. Let the screws near the front and back float: enlarge those holes slightly in the plastic, or use a slightly oversized pilot in the wood. Keep the screws along the center line tight.
+  - Leave a small reveal or overhang where the wood meets the plastic edge, rather than a flush joint, so seasonal movement doesn't show as a step.
 - **Glue-up:** the blank will likely need two or three boards glued together. Let it rest for a few days before machining.
 - **Finish:** use a thin finish that soaks in (oil or wipe-on poly) inside the key openings, and keep finish off the catch ledges.
-- **Floor:** the membrane needs a dead-flat surface to rest on.
+- **Clamping the membrane stack:** the original top shell presses the dome sheet and membrane down onto the bottom shell. The underside of the wood top must press them in the same places, and clear the PCB components.
 - **Wireless signal:** wood doesn't block it, but keep metal hardware away from the PCB's antenna area.
 
 ### Bits to buy
@@ -67,7 +76,7 @@ Check that you have a 1/8" collet for the iQ's spindle, since the small bits use
 1. Collect the measurements and photos listed below.
 2. **Test piece:** one row of key openings with clearances graded from tight to loose, cut in walnut with the production bits. Snap real keycaps into it to find the right clearance and to check whether walnut ledges hold up.
 3. **Parametric model** (CadQuery or OpenSCAD), driven by the measurements, exporting STEP and DXF files for CAM.
-4. Test cut the full case in MDF, then cut it in walnut.
+4. Test cut the top shell in MDF and fit it to the plastic bottom shell, then cut it in walnut.
 
 ## Still to collect
 
