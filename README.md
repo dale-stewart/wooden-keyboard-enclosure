@@ -39,7 +39,7 @@ All photos are taken from directly above on a cutting mat with an inch ruler.
 | `14-top-case-underside-end-a.jpg` | The same view, shifted to take in the end of the case beyond the main block. Overlaps `13-…`. |
 | `15-top-case-underside-end-b.jpg` | The other end of the case: navigation cluster, Easy-Switch keys and numpad. Scanned with the case turned 180°, overlapping `13-…`. |
 | `16-top-case-underside-stitched.jpg` | `13-…`, `14-…` and `15-…` stitched into one 600 dpi image of the whole top case underside, aligned on the overlaps. |
-| `17-top-case-underside-bosses-numbered.jpg` | `16-…` at half size with the bosses and pins numbered 1–25 and colored by type (red: screw boss; blue: index pin; green: hole to a palm-rest boss; orange: hex post, purpose unknown). The numpad end is at the bottom, the palm-rest edge on the right and the back edge on the left. |
+| `17-top-case-underside-bosses-numbered.jpg` | `16-…` at half size with the bosses and pins numbered 1–25 and colored by type (red: screw boss; blue: index pin; green: hole to a palm-rest boss; orange: hex-shaped indentation, purpose unknown). The numpad end is at the bottom, the palm-rest edge on the right and the back edge on the left. |
 
 Overall size is roughly 18" × 8", so the top shell fits on the iQ bed in one piece.
 
@@ -116,7 +116,7 @@ From `13-…`, `14-…` and `15-…`, and the stitched `16-top-case-underside-st
   - **Screw bosses (9): 1, 2, 7, 11, 12, 14, 20, 22, 25.** The screws come up through the bottom shell into these, so the wooden shell needs threaded inserts here. The ones near the back edge (1, 7, 20, 25) sit lower than the others.
   - **Index pins (8): 3, 8, 9, 10, 16, 17, 18, 23.** These locate the top shell on the bottom shell. The wooden shell needs matching pins, for example glued-in brass or hardwood dowels.
   - **Palm-rest holes (5): 4, 5, 13, 21, 24.** A row of holes in the palm-rest part of the top shell that lead to bosses on the palm rest's underside. The wooden shell needs through-holes here.
-  - **Hex posts (3): 6, 15, 19.** Not screw bosses; purpose unknown.
+  - **Hex-shaped indentations (3): 6, 15, 19.** Recesses, not posts or bosses; purpose unknown.
 
   Caliper distances between them (mm), compared with the scan. Each was measured directly center to center, mostly with the inside jaws and with the centers placed by eye, so each reading is approximate (roughly ±1 mm):
 
