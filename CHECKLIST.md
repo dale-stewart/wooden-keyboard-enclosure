@@ -12,6 +12,25 @@ The keycap and key-opening sections come first because the test piece depends on
 - Shoot square-on: camera pointed straight down, or straight across at table level for side views.
 - Name new photos to match the existing ones, continuing from `06-…`.
 
+## Hands-free setup
+
+Many of these shots need the phone, the part and a ruler all held still at once. Hold them with something other than your hands.
+
+**Phone**
+- Overhead shots: lay a shelf or board across two stacks of books and put the phone camera-down over the gap, or use an overhead phone arm.
+- Side views: stand the phone on its edge against a book, or use a small tripod clamp, with the lens at the height of the part.
+- Shutter: use the camera's voice shutter, the 3 or 10 s self-timer, or a Bluetooth remote.
+
+**Parts**
+- Keycaps on their side: press each into a blob of Blu-Tack or modeling clay so it stands with its clips pointing sideways.
+- Ruler at stem height: raise it on stacked coins or cards until it's level with the stem, then tape it down.
+- Underside of the top case: lay it face-down on two blocks and shoot down into it, instead of holding it up and shooting upward.
+- Small parts: hold them in a soldering helping-hands clamp, or a clothespin taped to a block.
+
+**Fewer photos**
+- Lay all the keycaps side by side next to a ruler and take one overhead shot of the undersides. Then turn them all 90° and take one shot of the side views.
+- The numbers come from the calipers, so photos only need to show shapes. A slightly crooked photo is fine.
+
 ## 1. Keycaps
 
 Take off one of each kind of key:
