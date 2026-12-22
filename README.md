@@ -30,6 +30,7 @@ All photos are taken from directly above on a cutting mat with an inch ruler.
 | `05-palm-rest.jpg` | Palm rest pad on its own. |
 | `06-keycaps-top.jpg` | Flatbed scan (Epson V600, 600 dpi) of the keycap tops, one of each kind except the space bar, with a cm ruler. 1 px = 0.042 mm. |
 | `07-keycaps-underside.jpg` | The same keycaps flipped over in place (Epson V600, 600 dpi). Layout, left to right: top row numpad Enter, numpad +, Enter, arrow, Q; middle row Left Shift, Right Shift; bottom row Easy-Switch 1, F2, F1, Backspace. |
+| `08-keycaps-underside-with-space.jpg` | The same underside scan with the space bar added below (Epson V600, 600 dpi). The space bar lies flat on its skirt this way up, so its outline is accurate. |
 
 Overall size is roughly 18" × 8", so the top shell fits on the iQ bed in one piece.
 
@@ -52,7 +53,7 @@ These are the outer outline at the base of each cap, measured from `06-keycaps-t
 | Right Shift | 44.8 × 18.5 |
 | Numpad Enter | 18.4 × 37.3 |
 | Numpad + | 18.2 × 37.2 |
-| Space | Not scanned: its curved top makes it tilt on the glass. Measure with calipers. |
+| Space | 102.2 long; depth varies from about 22.4 at one end to 24.3 near the middle (front edge is curved). From `08-keycaps-underside-with-space.jpg`. |
 
 Notes:
 - An 18 mm cap matches the standard 19 mm key pitch, which leaves about a 1 mm gap between caps.
@@ -60,11 +61,12 @@ Notes:
 
 ### Keycap undersides
 
-From `07-keycaps-underside.jpg`. Heights of stems and clips can't be read from a flatbed scan; measure them with calipers.
+From `07-keycaps-underside.jpg` and `08-keycaps-underside-with-space.jpg`. Heights of stems and clips can't be read from a flatbed scan; measure them with calipers.
 
 - **F1 and F2 differ in the stem block.** F2 has a stem block with wide open cells; F1 has narrower slots and a different web of ribs.
 - **Wide keys** (Shifts, Enter, Backspace) have a rectangular stem frame around a round ring that presses the dome, plus L-shaped hooks near the corners. These are probably the clips that catch under the frame's ledge.
 - **No stabilizer wires** are visible on any key, so the frame alone appears to keep the wide keys level.
+- **Space bar:** a central stem frame like the other wide keys, a pair of hooks on either side of it, a hook about a quarter of the way in from each end, and a clip at each end. No wire is on the cap. The end clips may hold a stabilizer wire that stays in the keyboard when the cap comes off; check the frame under the space bar.
 
 ## How the keys work
 

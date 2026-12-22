@@ -51,17 +51,16 @@ Take off one of each kind of key:
 
 For **each** key above:
 
-- [x] Photograph the underside, straight on, with a ruler. Done as a flatbed scan, `07-keycaps-underside.jpg`, for all keys except Space.
-- [ ] Space: photograph or scan the underside.
+- [x] Photograph the underside, straight on, with a ruler. Done as flatbed scans: `07-keycaps-underside.jpg`, and `08-keycaps-underside-with-space.jpg` for Space.
 - [ ] Photograph two side views turned 90° apart, so the clips show in profile.
 - [ ] Measure the stem or guide's width, depth and length.
 - [ ] Measure each clip: how far its hook sticks out, how thick it is, and how high it sits above the stem tip.
-- [x] Measure the cap's outer width and depth. Done from `06-keycaps-top.jpg` for all keys except Space; the results are in [README.md](README.md#keycap-outlines).
-- [ ] Space: measure its length and width with calipers, and its height at the middle and at each end (its top is curved).
+- [x] Measure the cap's outer width and depth. Done from `06-keycaps-top.jpg`, and from `08-keycaps-underside-with-space.jpg` for Space; the results are in [README.md](README.md#keycap-outlines).
+- [ ] Space: measure its height at the middle and at each end with calipers (its top is curved). Check its length and depth too, since its curved front edge makes the scan reading less certain.
 - [ ] Easy-Switch 1: check its width and depth with calipers (low contrast in the scan).
 - [ ] Measure each cap's height.
 - [x] Note whether it has stabilizer wires or extra guide posts. None were seen on the scanned keys.
-- [ ] Space: check for stabilizer wires or extra guide posts. If it has them, photograph them and how they attach.
+- [ ] Space: the cap has no wire, but it has clips at each end. Check whether a stabilizer wire stays in the keyboard frame under the space bar. If there is one, photograph it and how it attaches.
 
 ## 2. Key openings in the frame
 
