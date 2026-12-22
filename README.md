@@ -29,6 +29,7 @@ All photos are taken from directly above on a cutting mat with an inch ruler.
 | `04-assembled-top-with-keys.jpg` | Assembled keyboard from above, keycaps and palm rest in place. |
 | `05-palm-rest.jpg` | Palm rest pad on its own. |
 | `06-keycaps-top.jpg` | Flatbed scan (Epson V600, 600 dpi) of the keycap tops, one of each kind except the space bar, with a cm ruler. 1 px = 0.042 mm. |
+| `07-keycaps-underside.jpg` | The same keycaps flipped over in place (Epson V600, 600 dpi). Layout, left to right: top row numpad Enter, numpad +, Enter, arrow, Q; middle row Left Shift, Right Shift; bottom row Easy-Switch 1, F2, F1, Backspace. |
 
 Overall size is roughly 18" × 8", so the top shell fits on the iQ bed in one piece.
 
@@ -56,6 +57,14 @@ These are the outer outline at the base of each cap, measured from `06-keycaps-t
 Notes:
 - An 18 mm cap matches the standard 19 mm key pitch, which leaves about a 1 mm gap between caps.
 - F1 and F2 have the same outline, so whatever sets F2–F5 apart is on the underside.
+
+### Keycap undersides
+
+From `07-keycaps-underside.jpg`. Heights of stems and clips can't be read from a flatbed scan; measure them with calipers.
+
+- **F1 and F2 differ in the stem block.** F2 has a stem block with wide open cells; F1 has narrower slots and a different web of ribs.
+- **Wide keys** (Shifts, Enter, Backspace) have a rectangular stem frame around a round ring that presses the dome, plus L-shaped hooks near the corners. These are probably the clips that catch under the frame's ledge.
+- **No stabilizer wires** are visible on any key, so the frame alone appears to keep the wide keys level.
 
 ## How the keys work
 
