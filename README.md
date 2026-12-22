@@ -28,8 +28,34 @@ All photos are taken from directly above on a cutting mat with an inch ruler.
 | `03-top-case-underside-domes.jpg` | Top case, underside: rubber dome sheet over the key-frame, screw bosses, back ribs. |
 | `04-assembled-top-with-keys.jpg` | Assembled keyboard from above, keycaps and palm rest in place. |
 | `05-palm-rest.jpg` | Palm rest pad on its own. |
+| `06-keycaps-top.jpg` | Flatbed scan (Epson V600, 600 dpi) of the keycap tops, one of each kind except the space bar, with a cm ruler. 1 px = 0.042 mm. |
 
 Overall size is roughly 18" × 8", so the top shell fits on the iQ bed in one piece.
+
+## Measurements
+
+### Keycap outlines
+
+These are the outer outline at the base of each cap, measured from `06-keycaps-top.jpg` with the scan's tilt taken out. They are good to about ±0.3 mm; use calipers where more accuracy is needed.
+
+| Key | Width × depth (mm) |
+|---|---|
+| Q (standard letter key) | 18.0 × 18.3 |
+| Arrow | 18.0 × 18.3 |
+| F1 | 20.4 × 12.2 |
+| F2 (F2–F5) | 20.3 × 12.2 |
+| Easy-Switch 1 | ≈ 18.3 × 12.0 (low contrast in the scan, ±0.5 mm; check with calipers) |
+| Backspace | 31.0 × 18.3 |
+| Enter | 35.7 × 18.5 |
+| Left Shift | 41.6 × 18.4 |
+| Right Shift | 44.8 × 18.5 |
+| Numpad Enter | 18.4 × 37.3 |
+| Numpad + | 18.2 × 37.2 |
+| Space | Not scanned: its curved top makes it tilt on the glass. Measure with calipers. |
+
+Notes:
+- An 18 mm cap matches the standard 19 mm key pitch, which leaves about a 1 mm gap between caps.
+- F1 and F2 have the same outline, so whatever sets F2–F5 apart is on the underside.
 
 ## How the keys work
 
