@@ -35,7 +35,10 @@ All photos are taken from directly above on a cutting mat with an inch ruler.
 | `10-frame-space-area-no-wire.jpg` | Top case face-down on the scanner, space bar and some wide keys removed, stabilizer wire out (Epson V600, 600 dpi). The image is rotated 180° from the keyboard's normal view. The frame rests on the keycaps, so it sits above the glass: use for layout, not for exact sizes. One end of the space bar area is cut off at the edge of the scan. |
 | `11-frame-space-area-with-wire.jpg` | The same view with the stabilizer wire in place. |
 | `12-frame-space-area-full.jpg` | Top case face-down, the whole space bar area with the wire in place (Epson V600, 600 dpi). Rotated 90° from the normal view: the keyboard's front edge is on the left, its left end at the top. At the frame's height the scan reads about 0.9% large (calibrated on the wire). Also shows the Q opening and part of the Left Shift opening. |
-| `13-top-case-underside-main.jpg` | Top case face-up (underside toward the glass), dome sheet removed, most keycaps still fitted (Epson V600, 600 dpi). Covers the main block of keys, F-row to space bar row. The keyboard's rows run up and down the image, and its front edge is on the right. |
+| `13-top-case-underside-main.jpg` | Top case face-up (underside toward the glass), dome sheet and keycaps removed (Epson V600, 600 dpi). Covers the main block of keys, F-row to space bar row. The keyboard's rows run up and down the image, and its front edge is on the right. |
+| `14-top-case-underside-end-a.jpg` | The same view, shifted to take in the end of the case beyond the main block. Overlaps `13-…`. |
+| `15-top-case-underside-end-b.jpg` | The other end of the case: navigation cluster, Easy-Switch keys and numpad. Scanned with the case turned 180°, overlapping `13-…`. |
+| `16-top-case-underside-stitched.jpg` | `13-…`, `14-…` and `15-…` stitched into one 600 dpi image of the whole top case underside, aligned on the overlaps. |
 
 Overall size is roughly 18" × 8", so the top shell fits on the iQ bed in one piece.
 
@@ -104,13 +107,15 @@ From `10-frame-space-area-no-wire.jpg` and `11-frame-space-area-with-wire.jpg`:
 
 ### Top case underside
 
-From `13-top-case-underside-main.jpg`:
+From `13-…`, `14-…` and `15-…`, and the stitched `16-top-case-underside-stitched.jpg`:
 
 - **Key pitch along a row: 19.05 mm** (the standard ¾"), averaged over 26 key spacings in four rows. The underside rests close to the glass, so no scale correction was needed.
 - **Dome locator rings:** every key has a raised C-shaped ring, open on one side, around its stem guide. These locate the rubber domes. Wide keys have the same ring around their rectangular housing.
 - **Screw bosses:** round bosses with holes sit between the keys and along the edges. They mark where the wooden top shell will need threaded inserts. A full map needs the rest of the case scanned and two far-apart bosses measured with calipers.
 - **Space bar from below:** the stem housing, plus two rectangular slots about 62.8 mm apart, which are the guide sockets seen from below (the top-side scan gave about 62.1 mm). Two small round posts sit about 44 mm apart. The wire retainers are on the top side only.
-- The keycap clips and catch ledges are hidden by the fitted keycaps in this scan.
+- **Key guides:** with the keycaps off, each standard key's guide shows from below as an H-shaped opening with a tab on each side. The tabs are probably the catch ledges the keycap clips hook under. Their thickness needs calipers.
+- **Overall length** of the top case in the stitched image: about 428 mm. Stitching can add small errors, so check it with calipers before relying on it.
+- **Stitching:** the three scans were aligned on their overlaps (rotations of 1.6° and 0.05° corrected); the joins show no doubled edges.
 
 ### Other wide keys
 

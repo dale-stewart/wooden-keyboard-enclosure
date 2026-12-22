@@ -77,7 +77,7 @@ For **each** key above:
 For one opening of each type (matching the keycap list above):
 
 - [ ] Photograph it close up from directly above, with a ruler.
-- [ ] Photograph it from underneath with the dome sheet removed, showing the catch ledge.
+- [x] Photograph it from underneath with the dome sheet removed, showing the catch ledge. Done as flatbed scans of the whole underside (`13-…` to `16-…`).
 - [ ] Measure the opening's width and length.
 - [ ] Measure the ledge thickness.
 - [ ] Measure the guide depth and wall thickness.
