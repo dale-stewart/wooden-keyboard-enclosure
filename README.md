@@ -39,6 +39,7 @@ All photos are taken from directly above on a cutting mat with an inch ruler.
 | `14-top-case-underside-end-a.jpg` | The same view, shifted to take in the end of the case beyond the main block. Overlaps `13-…`. |
 | `15-top-case-underside-end-b.jpg` | The other end of the case: navigation cluster, Easy-Switch keys and numpad. Scanned with the case turned 180°, overlapping `13-…`. |
 | `16-top-case-underside-stitched.jpg` | `13-…`, `14-…` and `15-…` stitched into one 600 dpi image of the whole top case underside, aligned on the overlaps. |
+| `17-top-case-underside-bosses-numbered.jpg` | `16-…` at half size with the screw bosses numbered 1–25 (red: round boss with a hole; orange: hex post), for caliper measurements between bosses. The numpad end is at the bottom. |
 
 Overall size is roughly 18" × 8", so the top shell fits on the iQ bed in one piece.
 
@@ -111,7 +112,7 @@ From `13-…`, `14-…` and `15-…`, and the stitched `16-top-case-underside-st
 
 - **Key pitch along a row: 19.05 mm** (the standard ¾"), averaged over 26 key spacings in four rows. The underside rests close to the glass, so no scale correction was needed.
 - **Dome locator rings:** every key has a raised C-shaped ring, open on one side, around its stem guide. They fit around the domes of the dome sheet, which stays in the bottom shell, to locate the domes and press the sheet down. Wide keys have the same ring around their rectangular housing.
-- **Screw bosses:** round bosses with holes sit between the keys and along the edges. They mark where the wooden top shell will need threaded inserts. A full map needs the rest of the case scanned and two far-apart bosses measured with calipers.
+- **Screw bosses:** round bosses with holes sit between the keys and along the edges. They mark where the wooden top shell will need threaded inserts. They are numbered in `17-top-case-underside-bosses-numbered.jpg`. Measuring a few boss-to-boss distances with calipers will set the scan's scale, and then every boss position can be read from the scan.
 - **Space bar from below:** the stem housing, plus two rectangular slots about 62.8 mm apart, which are the guide sockets seen from below (the top-side scan gave about 62.1 mm). Two small round posts sit about 44 mm apart. The wire retainers are on the top side only.
 - **Key guides:** with the keycaps off, each standard key's guide shows from below as an H-shaped opening with a tab on each side. The tabs are probably the catch ledges the keycap clips hook under. Their thickness needs calipers.
 - **Overall length** of the top case in the stitched image: about 428 mm. Stitching can add small errors, so check it with calipers before relying on it.

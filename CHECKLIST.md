@@ -10,7 +10,7 @@ The keycap and key-opening sections come first because the test piece depends on
 - Rest the ruler at the same height as the surface being measured, not on the mat below it.
 - Stand back and zoom in instead of shooting close with a wide angle.
 - Shoot square-on: camera pointed straight down, or straight across at table level for side views.
-- Name new photos to match the existing ones, continuing from `08-…`.
+- Name new photos to match the existing ones, continuing from `18-…`.
 - For flat views (tops and undersides of small parts), use the flatbed scanner instead of the phone: 600 dpi, keys about 1 cm apart and 2 cm in from the edges, white paper on top, ruler in the scan. A scan has no perspective distortion, and its scale is known.
 
 ## Hands-free setup
@@ -88,6 +88,10 @@ For one opening of each type (matching the keycap list above):
 - [ ] Photograph the whole top case from directly above with all keycaps removed, ruler resting on the frame.
 - [x] Measure the key spacing, center to center, across a row: 19.05 mm, from `13-top-case-underside-main.jpg`.
 - [ ] Measure the key spacing, center to center, between rows.
+- [ ] Screw bosses: measure center-to-center distances between bosses numbered in `17-top-case-underside-bosses-numbered.jpg`. For each pair, take an outside-jaw reading across both bosses and an inside-jaw reading between them; the center distance is their average. Record both readings. Suggested pairs (scan estimates, ±1%):
+  - Along the length: 8→16 (≈176 mm), 10→18 (≈185), 4→13 (≈184), 13→24 (≈181).
+  - Front to back: 1→4 (≈124), 5→7 (≈131), 20→21 (≈125).
+  - If a pair is blocked by ribs, pick another pair more than about 100 mm apart.
 - [ ] Measure the frame's height above the table at each row, at the left end, middle and right end (the wave curve).
 - [ ] Measure how far a key travels, from rest to bottomed out.
 
