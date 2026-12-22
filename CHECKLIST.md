@@ -36,7 +36,8 @@ Many of these shots need the phone, the part and a ruler all held still at once.
 Take off one of each kind of key:
 
 - [ ] Standard letter key
-- [ ] F-row key
+- [ ] F1 (stands in for the standard F-row keys)
+- [ ] F2 (stands in for F2–F5, whose undersides differ from the rest of the F-row)
 - [ ] Easy-Switch key (1/2/3)
 - [ ] Space
 - [ ] Shift
