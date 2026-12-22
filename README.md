@@ -67,9 +67,11 @@ From `09-space-stabilizer-wire.jpg`. The wire is a flat U: a straight bar with a
 | Dimension | mm |
 |---|---|
 | Overall width, outside of leg to outside of leg | 97.8 |
-| Leg centre to leg centre | ≈ 96.6 |
+| Leg centre to leg centre | ≈ 96.8 |
 | Leg length, outside of bar to tip | 11.4 – 11.7 |
-| Wire diameter | ≈ 1.2 (from the legs; the scan's shading makes the bar read thicker). Confirm with calipers. |
+| Wire diameter | 0.99 measured with calipers (1.0 nominal) |
+
+The scan read the wire about 0.2 mm thicker than it is. Edges of shiny metal blur outward in a scan, so take thin metal parts from calipers, not from the scans.
 
 ### Keycap undersides
 
