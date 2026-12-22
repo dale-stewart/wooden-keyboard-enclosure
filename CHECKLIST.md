@@ -86,7 +86,7 @@ For one opening of each type (matching the keycap list above):
 ## 3. Key layout and heights
 
 - [ ] Photograph the whole top case from directly above with all keycaps removed, ruler resting on the frame.
-- [ ] Measure the key spacing, center to center, across a row.
+- [x] Measure the key spacing, center to center, across a row: 19.05 mm, from `13-top-case-underside-main.jpg`.
 - [ ] Measure the key spacing, center to center, between rows.
 - [ ] Measure the frame's height above the table at each row, at the left end, middle and right end (the wave curve).
 - [ ] Measure how far a key travels, from rest to bottomed out.
@@ -110,7 +110,7 @@ The plastic bottom shell stays, so the wood top must fit it exactly.
 - [ ] Measure the height of the PCB's tallest component above the bottom shell floor.
 - [ ] Photograph and measure where the original top shell's underside presses on the dome sheet and membrane (ribs, posts, flat areas).
 - [ ] Measure the clearance between each key's stem tip and the top of its dome when the key is at rest.
-- [ ] Photograph and measure any pins or posts that locate the dome sheet.
+- [ ] Photograph and measure any pins or posts that locate the dome sheet. Each key has a C-shaped locator ring on the top case's underside (`13-…`); check the dome sheet for pins too.
 - [ ] Status lights (Easy-Switch 1/2/3, caps lock, battery): record their positions and sizes, since the wood will need light windows.
 - [ ] Power switch: record its position, and whether it is reached through the top shell.
 
