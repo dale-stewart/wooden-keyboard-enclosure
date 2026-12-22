@@ -31,6 +31,7 @@ All photos are taken from directly above on a cutting mat with an inch ruler.
 | `06-keycaps-top.jpg` | Flatbed scan (Epson V600, 600 dpi) of the keycap tops, one of each kind except the space bar, with a cm ruler. 1 px = 0.042 mm. |
 | `07-keycaps-underside.jpg` | The same keycaps flipped over in place (Epson V600, 600 dpi). Layout, left to right: top row numpad Enter, numpad +, Enter, arrow, Q; middle row Left Shift, Right Shift; bottom row Easy-Switch 1, F2, F1, Backspace. |
 | `08-keycaps-underside-with-space.jpg` | The same underside scan with the space bar added below (Epson V600, 600 dpi). The space bar lies flat on its skirt this way up, so its outline is accurate. |
+| `09-space-stabilizer-wire.jpg` | The space bar's stabilizer wire on its own, lying flat (Epson V600, 600 dpi). |
 
 Overall size is roughly 18" × 8", so the top shell fits on the iQ bed in one piece.
 
@@ -58,6 +59,17 @@ These are the outer outline at the base of each cap, measured from `06-keycaps-t
 Notes:
 - An 18 mm cap matches the standard 19 mm key pitch, which leaves about a 1 mm gap between caps.
 - F1 and F2 have the same outline, so whatever sets F2–F5 apart is on the underside.
+
+### Space bar stabilizer wire
+
+From `09-space-stabilizer-wire.jpg`. The wire is a flat U: a straight bar with a sharp 90° bend at each end into a short leg, both legs in the same plane, with plain cut ends.
+
+| Dimension | mm |
+|---|---|
+| Overall width, outside of leg to outside of leg | 97.8 |
+| Leg centre to leg centre | ≈ 96.6 |
+| Leg length, outside of bar to tip | 11.4 – 11.7 |
+| Wire diameter | ≈ 1.2 (from the legs; the scan's shading makes the bar read thicker). Confirm with calipers. |
 
 ### Keycap undersides
 
