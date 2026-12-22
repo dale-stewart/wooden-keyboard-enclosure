@@ -34,6 +34,7 @@ All photos are taken from directly above on a cutting mat with an inch ruler.
 | `09-space-stabilizer-wire.jpg` | The space bar's stabilizer wire on its own, lying flat (Epson V600, 600 dpi). |
 | `10-frame-space-area-no-wire.jpg` | Top case face-down on the scanner, space bar and some wide keys removed, stabilizer wire out (Epson V600, 600 dpi). The image is rotated 180° from the keyboard's normal view. The frame rests on the keycaps, so it sits above the glass: use for layout, not for exact sizes. One end of the space bar area is cut off at the edge of the scan. |
 | `11-frame-space-area-with-wire.jpg` | The same view with the stabilizer wire in place. |
+| `12-frame-space-area-full.jpg` | Top case face-down, the whole space bar area with the wire in place (Epson V600, 600 dpi). Rotated 90° from the normal view: the keyboard's front edge is on the left, its left end at the top. At the frame's height the scan reads about 0.9% large (calibrated on the wire). Also shows the Q opening and part of the Left Shift opening. |
 
 Overall size is roughly 18" × 8", so the top shell fits on the iQ bed in one piece.
 
@@ -83,6 +84,22 @@ From `10-frame-space-area-no-wire.jpg` and `11-frame-space-area-with-wire.jpg`:
 - **Two guide sockets,** one on each side of the stem housing. They line up with the hooks a quarter of the way in from each end of the cap.
 - **Wire retainers:** the wire's bar runs along the back of the opening, behind the stem housing. Two small clips, one on each side of the stem housing, hold the bar so it can rotate. At each end, an L-shaped hook takes the wire where it bends into its leg. The legs point toward the front of the keyboard and engage the clips at the ends of the cap.
 - The frame sits above the glass in these scans, so their scale is not exact. Take the positions of the retainers from calipers.
+
+**Positions from `12-frame-space-area-full.jpg`**, along the space bar, in mm from the centre of the wire (negative = toward the keyboard's left end). Corrected for the scan's 0.9% scale error using the wire's known 96.8 mm leg spacing; good to about ±0.5 mm. Confirm the critical ones with calipers.
+
+| Feature | Position (mm) |
+|---|---|
+| Wire legs (in the end hooks) | −48.4, +48.4 |
+| Bar clips | −17.0, +16.3 (likely ±16.5 nominal) |
+| Guide sockets | −30.9, +31.2 (likely ±31 nominal) |
+| Stem housing centre | +0.3 (on the centre line) |
+| Space bar opening ends | −52.0, +51.8 (opening ≈ 103.8 long, so about 0.8 mm clearance at each end of the 102.2 mm cap) |
+
+| Other dimension | mm |
+|---|---|
+| Stem housing, outer length along the bar | ≈ 29.4 |
+| Stem housing, inner opening along the bar | ≈ 16.5 |
+| Wire bar behind the stem housing centre | ≈ 7.8 |
 
 ### Other wide keys
 
