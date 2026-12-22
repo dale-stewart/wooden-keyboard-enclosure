@@ -10,7 +10,8 @@ The keycap and key-opening sections come first because the test piece depends on
 - Rest the ruler at the same height as the surface being measured, not on the mat below it.
 - Stand back and zoom in instead of shooting close with a wide angle.
 - Shoot square-on: camera pointed straight down, or straight across at table level for side views.
-- Name new photos to match the existing ones, continuing from `06-…`.
+- Name new photos to match the existing ones, continuing from `08-…`.
+- For flat views (tops and undersides of small parts), use the flatbed scanner instead of the phone: 600 dpi, keys about 1 cm apart and 2 cm in from the edges, white paper on top, ruler in the scan. A scan has no perspective distortion, and its scale is known.
 
 ## Hands-free setup
 
@@ -35,27 +36,32 @@ Many of these shots need the phone, the part and a ruler all held still at once.
 
 Take off one of each kind of key:
 
-- [ ] Standard letter key
-- [ ] F1 (stands in for the standard F-row keys)
-- [ ] F2 (stands in for F2–F5, whose undersides differ from the rest of the F-row)
-- [ ] Easy-Switch key (1/2/3)
-- [ ] Space
-- [ ] Left Shift
-- [ ] Right Shift (differs from Left Shift)
-- [ ] Enter
-- [ ] Backspace
-- [ ] Numpad + (tall)
-- [ ] Numpad enter (tall)
-- [ ] Arrow key
+- [x] Standard letter key
+- [x] F1 (stands in for the standard F-row keys)
+- [x] F2 (stands in for F2–F5, whose undersides differ from the rest of the F-row)
+- [x] Easy-Switch key (1/2/3)
+- [x] Space
+- [x] Left Shift
+- [x] Right Shift (differs from Left Shift)
+- [x] Enter
+- [x] Backspace
+- [x] Numpad + (tall)
+- [x] Numpad enter (tall)
+- [x] Arrow key
 
 For **each** key above:
 
-- [ ] Photograph the underside, straight on, with a ruler at the height of the stem.
+- [x] Photograph the underside, straight on, with a ruler. Done as a flatbed scan, `07-keycaps-underside.jpg`, for all keys except Space.
+- [ ] Space: photograph or scan the underside.
 - [ ] Photograph two side views turned 90° apart, so the clips show in profile.
 - [ ] Measure the stem or guide's width, depth and length.
 - [ ] Measure each clip: how far its hook sticks out, how thick it is, and how high it sits above the stem tip.
-- [ ] Measure the cap's outer size and height.
-- [ ] Note whether it has stabilizer wires or extra guide posts. If it does, photograph them and how they attach.
+- [x] Measure the cap's outer width and depth. Done from `06-keycaps-top.jpg` for all keys except Space; the results are in [README.md](README.md#keycap-outlines).
+- [ ] Space: measure its length and width with calipers, and its height at the middle and at each end (its top is curved).
+- [ ] Easy-Switch 1: check its width and depth with calipers (low contrast in the scan).
+- [ ] Measure each cap's height.
+- [x] Note whether it has stabilizer wires or extra guide posts. None were seen on the scanned keys.
+- [ ] Space: check for stabilizer wires or extra guide posts. If it has them, photograph them and how they attach.
 
 ## 2. Key openings in the frame
 
