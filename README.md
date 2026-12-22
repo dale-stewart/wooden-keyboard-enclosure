@@ -39,7 +39,7 @@ All photos are taken from directly above on a cutting mat with an inch ruler.
 | `14-top-case-underside-end-a.jpg` | The same view, shifted to take in the end of the case beyond the main block. Overlaps `13-…`. |
 | `15-top-case-underside-end-b.jpg` | The other end of the case: navigation cluster, Easy-Switch keys and numpad. Scanned with the case turned 180°, overlapping `13-…`. |
 | `16-top-case-underside-stitched.jpg` | `13-…`, `14-…` and `15-…` stitched into one 600 dpi image of the whole top case underside, aligned on the overlaps. |
-| `17-top-case-underside-bosses-numbered.jpg` | `16-…` at half size with the screw bosses numbered 1–25 (red: round boss with a hole; orange: hex post), for caliper measurements between bosses. The numpad end is at the bottom. |
+| `17-top-case-underside-bosses-numbered.jpg` | `16-…` at half size with the bosses and pins numbered 1–25 and colored by type (red: screw boss; blue: index pin; green: hole to a palm-rest boss; orange: hex post, purpose unknown). The numpad end is at the bottom, the palm-rest edge on the right and the back edge on the left. |
 
 Overall size is roughly 18" × 8", so the top shell fits on the iQ bed in one piece.
 
@@ -112,7 +112,13 @@ From `13-…`, `14-…` and `15-…`, and the stitched `16-top-case-underside-st
 
 - **Key pitch along a row: 19.05 mm** (the standard ¾"), averaged over 26 key spacings in four rows. The underside rests close to the glass, so no scale correction was needed.
 - **Dome locator rings:** every key has a raised C-shaped ring, open on one side, around its stem guide. They fit around the domes of the dome sheet, which stays in the bottom shell, to locate the domes and press the sheet down. Wide keys have the same ring around their rectangular housing.
-- **Screw bosses:** round bosses with holes sit between the keys and along the edges. They mark where the wooden top shell will need threaded inserts. They are numbered in `17-top-case-underside-bosses-numbered.jpg`. Caliper distances between bosses (mm), compared with the scan. Each was measured directly center to center, mostly with the inside jaws and with the centers placed by eye, so each reading is approximate (roughly ±1 mm):
+- **Bosses and pins**, numbered in `17-top-case-underside-bosses-numbered.jpg`. They look alike in the scan but do different jobs:
+  - **Screw bosses (9): 1, 2, 7, 11, 12, 14, 20, 22, 25.** The screws come up through the bottom shell into these, so the wooden shell needs threaded inserts here. The ones near the back edge (1, 7, 20, 25) sit lower than the others.
+  - **Index pins (8): 3, 8, 9, 10, 16, 17, 18, 23.** These locate the top shell on the bottom shell. The wooden shell needs matching pins, for example glued-in brass or hardwood dowels.
+  - **Palm-rest holes (5): 4, 5, 13, 21, 24.** A row of holes in the palm-rest part of the top shell that lead to bosses on the palm rest's underside. The wooden shell needs through-holes here.
+  - **Hex posts (3): 6, 15, 19.** Not screw bosses; purpose unknown.
+
+  Caliper distances between them (mm), compared with the scan. Each was measured directly center to center, mostly with the inside jaws and with the centers placed by eye, so each reading is approximate (roughly ±1 mm):
 
   | Pair | Calipers | Scan | Difference |
   |---|---|---|---|
@@ -124,7 +130,7 @@ From `13-…`, `14-…` and `15-…`, and the stitched `16-top-case-underside-st
   | 5→7 (front to back) | 134.21 | 131.1 | +2.4% |
   | 20→21 (front to back) | 127.50 | 124.5 | +2.4% |
 
-  Along the length, the scan's scale is right to within about 0.3%. The exception is 13→24, which crosses the join to the numpad-end scan and suggests about 1.4 mm of stitching error there. Front to back, the calipers read 1–2.4% more than the scan. The likely cause is that the boss tips sit at different heights: calipers measure the straight-line distance between the tips, while the scan sees only the flat projection. Since 5→7 and 20→21 run within single scans, a scanner error that size is unlikely. Boss heights will confirm or rule this out. Placing the centers by eye could also account for 1–3 mm, so the three front-to-back pairs should be remeasured with an outside-jaw and an inside-jaw reading each.
+  Along the length, the scan's scale is right to within about 0.3%. The exception is 13→24, which crosses the join to the numpad-end scan and suggests about 1.4 mm of stitching error there. Front to back, the calipers read 1–2.4% more than the scan. Each of these pairs runs from a low back-edge screw boss (1, 7, 20) to a palm-rest hole, so the tips sit at different heights: calipers measure the straight-line distance between them, while the scan sees only the flat projection. Since 5→7 and 20→21 run within single scans, a scanner error that size is unlikely. Boss heights will show how much the height difference accounts for. Placing the centers by eye could also account for 1–3 mm, so the three front-to-back pairs should be remeasured with an outside-jaw and an inside-jaw reading each.
 - **Space bar from below:** the stem housing, plus two rectangular slots about 62.8 mm apart, which are the guide sockets seen from below (the top-side scan gave about 62.1 mm). Two small round posts sit about 44 mm apart. The wire retainers are on the top side only.
 - **Key guides:** with the keycaps off, each standard key's guide shows from below as an H-shaped opening with a tab on each side. The tabs are probably the catch ledges the keycap clips hook under. Their thickness needs calipers.
 - **Overall length** of the top case in the stitched image: about 428 mm. Stitching can add small errors, so check it with calipers before relying on it.
@@ -156,7 +162,7 @@ From `07-keycaps-underside.jpg` and `08-keycaps-underside-with-space.jpg`. Heigh
   - **Machine both sides:** cut the openings from the top, flip the board onto alignment pins, and pocket the underside so the ledge is left behind.
   - **Laminate two layers:** a thin top plate has the tight openings and forms the ledge, and a thicker layer underneath has larger openings that give the clips room.
 - **Inside corners** are rounded to match the radius of the bit that cuts them. Key openings need small bits, or extra relief cut into the corners.
-- **The original top shell's snap clips and hollow screw bosses won't be copied.** The wood top shell fastens to the plastic bottom shell with the original screws, driven up through the bottom shell into brass threaded inserts in the wood, at the same positions as the original bosses. Any snap clips on the bottom shell will need matching catches or clearance pockets in the wood.
+- **The original top shell's snap clips and hollow screw bosses won't be copied.** The wood top shell fastens to the plastic bottom shell with the original screws, driven up through the bottom shell into brass threaded inserts in the wood, at the positions of the nine original screw bosses. The eight index pins become pins in the wood, and the five palm-rest holes become through-holes (see [Top case underside](#top-case-underside)). Any snap clips on the bottom shell will need matching catches or clearance pockets in the wood.
 - **The wave-shaped top surface** will be carved in 3D with ball-end bits.
 
 ### Walnut considerations

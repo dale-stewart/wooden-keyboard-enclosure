@@ -94,7 +94,10 @@ For one opening of each type (matching the keycap list above):
   - If a pair is blocked by ribs, pick another pair more than about 100 mm apart.
   - Done; results in [README.md](README.md#top-case-underside).
 - [ ] Screw bosses: remeasure 1→4, 5→7 and 20→21 with two readings each: outside jaws across the outer walls of both bosses, and inside jaws between their facing walls. The center distance is the average.
-- [ ] Screw bosses: with the top case upside down on a flat table, measure each red boss tip's height above the table (calipers' depth rod), at least 1, 4, 5, 7, 13, 20, 21 and 24. This checks whether height differences explain the front-to-back readings.
+- [ ] Bosses and pins: with the top case upside down on a flat table, measure the tip height above the table (calipers' depth rod) of every screw boss (1, 2, 7, 11, 12, 14, 20, 22, 25), every index pin (3, 8, 9, 10, 16, 17, 18, 23) and the palm-rest holes' rims (4, 5, 13, 21, 24).
+- [ ] Index pins: measure each pin's diameter and length, and find the matching sockets in the bottom shell.
+- [ ] Palm-rest holes: measure their diameter, and check how the palm rest's bosses fasten (screws from below?).
+- [ ] Hex posts 6, 15 and 19: find what they touch in the bottom shell when assembled.
 - [ ] Measure the frame's height above the table at each row, at the left end, middle and right end (the wave curve).
 - [ ] Measure how far a key travels, from rest to bottomed out.
 
