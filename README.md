@@ -24,8 +24,8 @@ All photos are taken from directly above on a cutting mat with an inch ruler.
 | File | Contents |
 |---|---|
 | `01-bottom-case-exterior.jpg` | Bottom case, outside: screw holes, rubber feet, battery door, tilt-leg slots, receiver slot. (Slightly blurry; needs a retake.) |
-| `02-bottom-case-interior-membrane-pcb.jpg` | Bottom case, inside: membrane in place, PCB at lower right, screw bosses, ribs. |
-| `03-top-case-underside-domes.jpg` | Top case, underside: rubber dome sheet over the key-frame, screw bosses, back ribs. |
+| `02-bottom-case-interior-membrane-pcb.jpg` | Bottom case, inside: membrane and the translucent dome sheet in place (the dome sheet stays here with the electronics), PCB at lower right, screw bosses, ribs. |
+| `03-top-case-underside.jpg` | Top case, underside: key guides, screw bosses, back ribs. (The dome sheet stays in the bottom shell; see `02-…`.) |
 | `04-assembled-top-with-keys.jpg` | Assembled keyboard from above, keycaps and palm rest in place. |
 | `05-palm-rest.jpg` | Palm rest pad on its own. |
 | `06-keycaps-top.jpg` | Flatbed scan (Epson V600, 600 dpi) of the keycap tops, one of each kind except the space bar, with a cm ruler. 1 px = 0.042 mm. |
@@ -35,7 +35,7 @@ All photos are taken from directly above on a cutting mat with an inch ruler.
 | `10-frame-space-area-no-wire.jpg` | Top case face-down on the scanner, space bar and some wide keys removed, stabilizer wire out (Epson V600, 600 dpi). The image is rotated 180° from the keyboard's normal view. The frame rests on the keycaps, so it sits above the glass: use for layout, not for exact sizes. One end of the space bar area is cut off at the edge of the scan. |
 | `11-frame-space-area-with-wire.jpg` | The same view with the stabilizer wire in place. |
 | `12-frame-space-area-full.jpg` | Top case face-down, the whole space bar area with the wire in place (Epson V600, 600 dpi). Rotated 90° from the normal view: the keyboard's front edge is on the left, its left end at the top. At the frame's height the scan reads about 0.9% large (calibrated on the wire). Also shows the Q opening and part of the Left Shift opening. |
-| `13-top-case-underside-main.jpg` | Top case face-up (underside toward the glass), dome sheet and keycaps removed (Epson V600, 600 dpi). Covers the main block of keys, F-row to space bar row. The keyboard's rows run up and down the image, and its front edge is on the right. |
+| `13-top-case-underside-main.jpg` | Top case face-up (underside toward the glass), keycaps removed (Epson V600, 600 dpi). Covers the main block of keys, F-row to space bar row. The keyboard's rows run up and down the image, and its front edge is on the right. |
 | `14-top-case-underside-end-a.jpg` | The same view, shifted to take in the end of the case beyond the main block. Overlaps `13-…`. |
 | `15-top-case-underside-end-b.jpg` | The other end of the case: navigation cluster, Easy-Switch keys and numpad. Scanned with the case turned 180°, overlapping `13-…`. |
 | `16-top-case-underside-stitched.jpg` | `13-…`, `14-…` and `15-…` stitched into one 600 dpi image of the whole top case underside, aligned on the overlaps. |
@@ -110,7 +110,7 @@ From `10-frame-space-area-no-wire.jpg` and `11-frame-space-area-with-wire.jpg`:
 From `13-…`, `14-…` and `15-…`, and the stitched `16-top-case-underside-stitched.jpg`:
 
 - **Key pitch along a row: 19.05 mm** (the standard ¾"), averaged over 26 key spacings in four rows. The underside rests close to the glass, so no scale correction was needed.
-- **Dome locator rings:** every key has a raised C-shaped ring, open on one side, around its stem guide. These locate the rubber domes. Wide keys have the same ring around their rectangular housing.
+- **Dome locator rings:** every key has a raised C-shaped ring, open on one side, around its stem guide. They fit around the domes of the dome sheet, which stays in the bottom shell, to locate the domes and press the sheet down. Wide keys have the same ring around their rectangular housing.
 - **Screw bosses:** round bosses with holes sit between the keys and along the edges. They mark where the wooden top shell will need threaded inserts. A full map needs the rest of the case scanned and two far-apart bosses measured with calipers.
 - **Space bar from below:** the stem housing, plus two rectangular slots about 62.8 mm apart, which are the guide sockets seen from below (the top-side scan gave about 62.1 mm). Two small round posts sit about 44 mm apart. The wire retainers are on the top side only.
 - **Key guides:** with the keycaps off, each standard key's guide shows from below as an H-shaped opening with a tab on each side. The tabs are probably the catch ledges the keycap clips hook under. Their thickness needs calipers.

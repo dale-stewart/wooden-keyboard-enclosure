@@ -77,7 +77,7 @@ For **each** key above:
 For one opening of each type (matching the keycap list above):
 
 - [ ] Photograph it close up from directly above, with a ruler.
-- [x] Photograph it from underneath with the dome sheet removed, showing the catch ledge. Done as flatbed scans of the whole underside (`13-…` to `16-…`).
+- [x] Photograph it from underneath, showing the catch ledge. Done as flatbed scans of the whole underside (`13-…` to `16-…`).
 - [ ] Measure the opening's width and length.
 - [ ] Measure the ledge thickness.
 - [ ] Measure the guide depth and wall thickness.
@@ -110,7 +110,7 @@ The plastic bottom shell stays, so the wood top must fit it exactly.
 - [ ] Measure the height of the PCB's tallest component above the bottom shell floor.
 - [ ] Photograph and measure where the original top shell's underside presses on the dome sheet and membrane (ribs, posts, flat areas).
 - [ ] Measure the clearance between each key's stem tip and the top of its dome when the key is at rest.
-- [ ] Photograph and measure any pins or posts that locate the dome sheet. Each key has a C-shaped locator ring on the top case's underside (`13-…`); check the dome sheet for pins too.
+- [ ] Photograph and measure any pins or posts that locate the dome sheet in the bottom shell. Each key also has a C-shaped ring on the top case's underside (`13-…`) that fits around its dome.
 - [ ] Status lights (Easy-Switch 1/2/3, caps lock, battery): record their positions and sizes, since the wood will need light windows.
 - [ ] Power switch: record its position, and whether it is reached through the top shell.
 
