@@ -32,6 +32,8 @@ All photos are taken from directly above on a cutting mat with an inch ruler.
 | `07-keycaps-underside.jpg` | The same keycaps flipped over in place (Epson V600, 600 dpi). Layout, left to right: top row numpad Enter, numpad +, Enter, arrow, Q; middle row Left Shift, Right Shift; bottom row Easy-Switch 1, F2, F1, Backspace. |
 | `08-keycaps-underside-with-space.jpg` | The same underside scan with the space bar added below (Epson V600, 600 dpi). The space bar lies flat on its skirt this way up, so its outline is accurate. |
 | `09-space-stabilizer-wire.jpg` | The space bar's stabilizer wire on its own, lying flat (Epson V600, 600 dpi). |
+| `10-frame-space-area-no-wire.jpg` | Top case face-down on the scanner, space bar and some wide keys removed, stabilizer wire out (Epson V600, 600 dpi). The image is rotated 180° from the keyboard's normal view. The frame rests on the keycaps, so it sits above the glass: use for layout, not for exact sizes. One end of the space bar area is cut off at the edge of the scan. |
+| `11-frame-space-area-with-wire.jpg` | The same view with the stabilizer wire in place. |
 
 Overall size is roughly 18" × 8", so the top shell fits on the iQ bed in one piece.
 
@@ -73,13 +75,26 @@ From `09-space-stabilizer-wire.jpg`. The wire is a flat U: a straight bar with a
 
 The scan read the wire about 0.2 mm thicker than it is. Edges of shiny metal blur outward in a scan, so take thin metal parts from calipers, not from the scans.
 
+### Frame under the space bar
+
+From `10-frame-space-area-no-wire.jpg` and `11-frame-space-area-with-wire.jpg`:
+
+- **Central stem housing:** a rectangular guide for the space bar's stem, with a small catch on each side, like the housings for the other wide keys.
+- **Two guide sockets,** one on each side of the stem housing. They line up with the hooks a quarter of the way in from each end of the cap.
+- **Wire retainers:** the wire's bar runs along the front of the opening. Two small clips, one on each side of the stem housing, hold the bar so it can rotate. At each end, an L-shaped hook takes the wire where it bends into its leg. The legs point toward the back of the keyboard and engage the clips at the ends of the cap.
+- The frame sits above the glass in these scans, so their scale is not exact. Take the positions of the retainers from calipers.
+
+### Other wide keys
+
+In the same scans, the openings for **Right Shift, Enter and Backspace** have only a central stem housing: no wire retainers. These keys have no stabilizers. Left Shift and the tall numpad keys weren't in the scan.
+
 ### Keycap undersides
 
 From `07-keycaps-underside.jpg` and `08-keycaps-underside-with-space.jpg`. Heights of stems and clips can't be read from a flatbed scan; measure them with calipers.
 
 - **F1 and F2 differ in the stem block.** F2 has a stem block with wide open cells; F1 has narrower slots and a different web of ribs.
 - **Wide keys** (Shifts, Enter, Backspace) have a rectangular stem frame around a round ring that presses the dome, plus L-shaped hooks near the corners. These are probably the clips that catch under the frame's ledge.
-- **No stabilizer wires are on the caps.** A wire can stay in the keyboard frame when its cap comes off, as the space bar's does, so the frame under the other wide keys still needs checking.
+- **No stabilizer wires are on the caps.** Only the space bar has one, and it stays in the frame (see [Frame under the space bar](#frame-under-the-space-bar)).
 - **Space bar:** a central stem frame like the other wide keys, a pair of hooks on either side of it, a hook about a quarter of the way in from each end, and a clip at each end. No wire is on the cap: the space bar's **wire stabilizer stays in the keyboard frame** (confirmed 2026-12-22). The end clips on the cap hook onto the wire.
 
 ## How the keys work

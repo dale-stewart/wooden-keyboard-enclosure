@@ -62,12 +62,14 @@ For **each** key above:
 - [x] Note whether it has stabilizer wires or extra guide posts. None were seen on the scanned keys.
 - [x] Space: check for a stabilizer wire. It has one, and the wire stays in the keyboard frame.
 - [x] Space stabilizer: scan the wire on its own (`09-space-stabilizer-wire.jpg`).
-- [ ] Space stabilizer: photograph how the frame holds the wire (close-ups from above and from underneath).
+- [x] Space stabilizer: scan how the frame holds the wire (`10-…` and `11-…`).
+- [ ] Space stabilizer: rescan the space bar area with the whole opening in the scan (one end is cut off in `10-…` and `11-…`).
 - [x] Space stabilizer: measure the wire's overall length and its bent ends, from the scan ([README.md](README.md#space-bar-stabilizer-wire)).
 - [x] Space stabilizer: confirm the wire's diameter with calipers: 0.99 mm (1.0 mm nominal).
 - [ ] Space stabilizer: measure where the wire pivots in the frame, from the center of the space bar opening, and which way the legs point (toward the front or the back).
 - [ ] Space stabilizer: measure the frame's retainer hooks: their size, height and the gap the wire sits in.
-- [ ] Check the frame under the other wide keys (Shifts, Enter, Backspace, numpad Enter, numpad +) for stabilizer wires that stay in the frame.
+- [x] Check the frame under Right Shift, Enter and Backspace for stabilizer wires: none.
+- [ ] Check the frame under Left Shift, numpad Enter and numpad + for stabilizer wires.
 
 ## 2. Key openings in the frame
 
