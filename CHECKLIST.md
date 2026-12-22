@@ -40,7 +40,8 @@ Take off one of each kind of key:
 - [ ] F2 (stands in for F2–F5, whose undersides differ from the rest of the F-row)
 - [ ] Easy-Switch key (1/2/3)
 - [ ] Space
-- [ ] Shift
+- [ ] Left Shift
+- [ ] Right Shift (differs from Left Shift)
 - [ ] Enter
 - [ ] Backspace
 - [ ] Numpad + (tall)
