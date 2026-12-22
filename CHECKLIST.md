@@ -93,6 +93,7 @@ For one opening of each type (matching the keycap list above):
   - Front to back: 1→4 (≈124), 5→7 (≈131), 20→21 (≈125).
   - If a pair is blocked by ribs, pick another pair more than about 100 mm apart.
   - Done; results in [README.md](README.md#top-case-underside).
+- [ ] Screw bosses: remeasure 1→4, 5→7 and 20→21 with two readings each: outside jaws across the outer walls of both bosses, and inside jaws between their facing walls. The center distance is the average.
 - [ ] Screw bosses: with the top case upside down on a flat table, measure each red boss tip's height above the table (calipers' depth rod), at least 1, 4, 5, 7, 13, 20, 21 and 24. This checks whether height differences explain the front-to-back readings.
 - [ ] Measure the frame's height above the table at each row, at the left end, middle and right end (the wave curve).
 - [ ] Measure how far a key travels, from rest to bottomed out.

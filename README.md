@@ -112,7 +112,7 @@ From `13-…`, `14-…` and `15-…`, and the stitched `16-top-case-underside-st
 
 - **Key pitch along a row: 19.05 mm** (the standard ¾"), averaged over 26 key spacings in four rows. The underside rests close to the glass, so no scale correction was needed.
 - **Dome locator rings:** every key has a raised C-shaped ring, open on one side, around its stem guide. They fit around the domes of the dome sheet, which stays in the bottom shell, to locate the domes and press the sheet down. Wide keys have the same ring around their rectangular housing.
-- **Screw bosses:** round bosses with holes sit between the keys and along the edges. They mark where the wooden top shell will need threaded inserts. They are numbered in `17-top-case-underside-bosses-numbered.jpg`. Caliper distances between bosses (mm), compared with the scan:
+- **Screw bosses:** round bosses with holes sit between the keys and along the edges. They mark where the wooden top shell will need threaded inserts. They are numbered in `17-top-case-underside-bosses-numbered.jpg`. Caliper distances between bosses (mm), compared with the scan. Each was measured directly center to center, mostly with the inside jaws and with the centers placed by eye, so each reading is approximate (roughly ±1 mm):
 
   | Pair | Calipers | Scan | Difference |
   |---|---|---|---|
@@ -124,7 +124,7 @@ From `13-…`, `14-…` and `15-…`, and the stitched `16-top-case-underside-st
   | 5→7 (front to back) | 134.21 | 131.1 | +2.4% |
   | 20→21 (front to back) | 127.50 | 124.5 | +2.4% |
 
-  Along the length, the scan's scale is right to within about 0.3%. The exception is 13→24, which crosses the join to the numpad-end scan and suggests about 1.4 mm of stitching error there. Front to back, the calipers read 1–2.4% more than the scan. The likely cause is that the boss tips sit at different heights: calipers measure the straight-line distance between the tips, while the scan sees only the flat projection. Since 5→7 and 20→21 run within single scans, a scanner error that size is unlikely. Boss heights will confirm or rule this out.
+  Along the length, the scan's scale is right to within about 0.3%. The exception is 13→24, which crosses the join to the numpad-end scan and suggests about 1.4 mm of stitching error there. Front to back, the calipers read 1–2.4% more than the scan. The likely cause is that the boss tips sit at different heights: calipers measure the straight-line distance between the tips, while the scan sees only the flat projection. Since 5→7 and 20→21 run within single scans, a scanner error that size is unlikely. Boss heights will confirm or rule this out. Placing the centers by eye could also account for 1–3 mm, so the three front-to-back pairs should be remeasured with an outside-jaw and an inside-jaw reading each.
 - **Space bar from below:** the stem housing, plus two rectangular slots about 62.8 mm apart, which are the guide sockets seen from below (the top-side scan gave about 62.1 mm). Two small round posts sit about 44 mm apart. The wire retainers are on the top side only.
 - **Key guides:** with the keycaps off, each standard key's guide shows from below as an H-shaped opening with a tab on each side. The tabs are probably the catch ledges the keycap clips hook under. Their thickness needs calipers.
 - **Overall length** of the top case in the stitched image: about 428 mm. Stitching can add small errors, so check it with calipers before relying on it.
