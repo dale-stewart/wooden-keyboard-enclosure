@@ -81,7 +81,7 @@ From `10-frame-space-area-no-wire.jpg` and `11-frame-space-area-with-wire.jpg`:
 
 - **Central stem housing:** a rectangular guide for the space bar's stem, with a small catch on each side, like the housings for the other wide keys.
 - **Two guide sockets,** one on each side of the stem housing. They line up with the hooks a quarter of the way in from each end of the cap.
-- **Wire retainers:** the wire's bar runs along the front of the opening. Two small clips, one on each side of the stem housing, hold the bar so it can rotate. At each end, an L-shaped hook takes the wire where it bends into its leg. The legs point toward the back of the keyboard and engage the clips at the ends of the cap.
+- **Wire retainers:** the wire's bar runs along the back of the opening, behind the stem housing. Two small clips, one on each side of the stem housing, hold the bar so it can rotate. At each end, an L-shaped hook takes the wire where it bends into its leg. The legs point toward the front of the keyboard and engage the clips at the ends of the cap.
 - The frame sits above the glass in these scans, so their scale is not exact. Take the positions of the retainers from calipers.
 
 ### Other wide keys

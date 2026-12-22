@@ -66,7 +66,7 @@ For **each** key above:
 - [ ] Space stabilizer: rescan the space bar area with the whole opening in the scan (one end is cut off in `10-…` and `11-…`).
 - [x] Space stabilizer: measure the wire's overall length and its bent ends, from the scan ([README.md](README.md#space-bar-stabilizer-wire)).
 - [x] Space stabilizer: confirm the wire's diameter with calipers: 0.99 mm (1.0 mm nominal).
-- [ ] Space stabilizer: measure where the wire pivots in the frame, from the center of the space bar opening, and which way the legs point (toward the front or the back).
+- [ ] Space stabilizer: measure where the wire pivots in the frame (the two bar clips and the two end hooks), from the center of the space bar opening. The legs point toward the front.
 - [ ] Space stabilizer: measure the frame's retainer hooks: their size, height and the gap the wire sits in.
 - [x] Check the frame under Right Shift, Enter and Backspace for stabilizer wires: none.
 - [ ] Check the frame under Left Shift, numpad Enter and numpad + for stabilizer wires.
