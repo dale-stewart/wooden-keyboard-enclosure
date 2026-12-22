@@ -65,8 +65,8 @@ From `07-keycaps-underside.jpg` and `08-keycaps-underside-with-space.jpg`. Heigh
 
 - **F1 and F2 differ in the stem block.** F2 has a stem block with wide open cells; F1 has narrower slots and a different web of ribs.
 - **Wide keys** (Shifts, Enter, Backspace) have a rectangular stem frame around a round ring that presses the dome, plus L-shaped hooks near the corners. These are probably the clips that catch under the frame's ledge.
-- **No stabilizer wires** are visible on any key, so the frame alone appears to keep the wide keys level.
-- **Space bar:** a central stem frame like the other wide keys, a pair of hooks on either side of it, a hook about a quarter of the way in from each end, and a clip at each end. No wire is on the cap. The end clips may hold a stabilizer wire that stays in the keyboard when the cap comes off; check the frame under the space bar.
+- **No stabilizer wires are on the caps.** A wire can stay in the keyboard frame when its cap comes off, as the space bar's does, so the frame under the other wide keys still needs checking.
+- **Space bar:** a central stem frame like the other wide keys, a pair of hooks on either side of it, a hook about a quarter of the way in from each end, and a clip at each end. No wire is on the cap: the space bar's **wire stabilizer stays in the keyboard frame** (confirmed 2026-12-22). The end clips on the cap hook onto the wire.
 
 ## How the keys work
 
@@ -85,6 +85,7 @@ From `07-keycaps-underside.jpg` and `08-keycaps-underside-with-space.jpg`. Heigh
 - **The wave-shaped top surface** will be carved in 3D with ball-end bits.
 
 ### Walnut considerations
+- **Stabilizer wire mounts:** the space bar's wire stabilizer is held by the original frame, so the wooden frame must hold it too, with the wire's pivot points in the same places. Small retainer hooks like the plastic ones would be fragile in walnut. Options: cut retainers in a hard maple or baltic birch underlayer (the same layer as the ledge fallback below), or use small screwed-on retainers (brass, or 3D-printed) seated in pockets.
 - **Thin ledges** in walnut can split along the grain when a keycap snaps in. If the test piece shows this happening, the fallback is a thin hidden layer of hard maple or baltic birch glued under the walnut to form the ledges.
 - **Wood movement:** expect up to about 1/16" of seasonal change across the ~8" depth.
   - Run the grain along the length of the keyboard.

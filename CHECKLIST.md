@@ -60,7 +60,11 @@ For **each** key above:
 - [ ] Easy-Switch 1: check its width and depth with calipers (low contrast in the scan).
 - [ ] Measure each cap's height.
 - [x] Note whether it has stabilizer wires or extra guide posts. None were seen on the scanned keys.
-- [ ] Space: the cap has no wire, but it has clips at each end. Check whether a stabilizer wire stays in the keyboard frame under the space bar. If there is one, photograph it and how it attaches.
+- [x] Space: check for a stabilizer wire. It has one, and the wire stays in the keyboard frame.
+- [ ] Space stabilizer: photograph or scan the wire on its own, and photograph how the frame holds it (close-ups from above and from underneath).
+- [ ] Space stabilizer: measure the wire's diameter, its overall length, the length and angle of its bent ends, and where it pivots in the frame, measured from the center of the space bar opening.
+- [ ] Space stabilizer: measure the frame's retainer hooks: their size, height and the gap the wire sits in.
+- [ ] Check the frame under the other wide keys (Shifts, Enter, Backspace, numpad Enter, numpad +) for stabilizer wires that stay in the frame.
 
 ## 2. Key openings in the frame
 
