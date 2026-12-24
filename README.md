@@ -43,6 +43,9 @@ All photos are taken from directly above on a cutting mat with an inch ruler.
 | `18-bottom-shell-rim-stitched.jpg` | Bottom shell, rim face-down on the scanner with the membrane, dome sheet and PCB in place: four 600 dpi scans stitched into one (`img10` and `img11` for the middle, `img14` and `img15` for the ends, which sat clear of the scanner's edge). Shows the mating outline, the rim's inner wall, and the screw, pin and palm-rest holes from inside. The back edge is on the left, the palm-rest edge on the right. |
 | `19-bottom-shell-outside-stitched.jpg` | Bottom shell from underneath: two 600 dpi scans (`img12`, `img13`) stitched into one. Shows every hole through the bottom (the screws, the index pins' through-holes and the palm-rest screws), the fold-out feet and the battery cover. Mirror image of `18-…`. |
 | `20-bottom-shell-hole-map.jpg` | `19-…` at half size with every hole through the bottom shell labelled: screws (red, numbered as in `17-…`), index pins (blue) and the seven counterbored palm-rest screw holes A–G (orange). |
+| `21-palm-rest-underside-end-a.jpg` | Palm rest underside, one end (from `img16`, 600 dpi, cropped). |
+| `22-palm-rest-underside-middle.jpg` | Palm rest underside, middle (from `img18`, turned 90° to match, cropped). |
+| `23-palm-rest-underside-end-b.jpg` | Palm rest underside, other end (from `img17`, cropped). Not stitched; see [Palm rest](#palm-rest-underside). |
 
 Overall size is roughly 18" × 8", so the top shell fits on the iQ bed in one piece.
 
@@ -178,6 +181,14 @@ From `18-bottom-shell-rim-stitched.jpg` and `19-bottom-shell-outside-stitched.jp
   - **Index pin through-holes:** 6.0 mm across in the scan (for the 5 mm pins). The pins sit in three tidy rows, at X ≈ −39, 0 and +38.
   - **Screws:** holes about 2.9 mm across. Screws 1 and 25 sit in the oval rubber-foot recesses at the back corners. Screws 7 and 20 are under the fold-out feet (confirmed), so they don't show in the scan; their positions here are carried over from the top case (`17-…`).
   - **Palm-rest screws A–G (7):** counterbored holes, 7.6 mm outer diameter with a 5.4 mm counterbore and a 3.4 mm screw hole (calipers); these hold the top shell and palm rest assembly to the bottom shell. G sits in the oval rubber-foot recess on the front edge, directly across from screw 12. Mapped into the top-case scan, B and D fall in two large round holes in the top case (about 9 mm across, not numbered in `17-…`), and A, C, E, F and G fall beyond the top case's front edge, under the palm rest. What these screws thread into is still to be confirmed.
+
+### Palm rest underside
+
+From `21-…`, `22-…` and `23-…`:
+
+- **Not stitched.** The palm rest is curved, so it rests on the glass differently in each scan, and the same features land at different spacings (the molded "SB3882-PALMREST" text is about 25% shorter in the middle scan than in `23-…`). The boss positions that matter are already fixed by the holes in the two shells.
+- **Bosses:** about 14 in all. Some have cross-ribs, some are plain.
+- **Which screws go where (likely, not confirmed):** the cross-ribbed bosses come in side-by-side pairs about 24–25 mm apart, the same spacing as the bottom shell's palm-rest screws B and C (24.6 mm) and D and E (24.7 mm). So the A–G screws from the bottom shell probably thread into the palm rest, and the plain bosses take the five screws through the top shell (4, 5, 13, 21, 24).
 
 ### Other wide keys
 
