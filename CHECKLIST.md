@@ -100,7 +100,8 @@ For one opening of each type (matching the keycap list above):
 - [x] Index pins: 8 and 16 are the 7.8–8.0 mm ones.
 - [ ] Index pins: measure the diameter of the bottom shell's holes.
 - [x] Palm-rest holes, bottom shell side: 7.6 mm outer diameter, 5.4 mm counterbore for the screw head, about 3.4 mm screw hole; screws come up from below.
-- [ ] Palm-rest holes, top shell side: measure the holes' diameter, and the outer diameter and length of the palm rest's bosses, to see whether the bosses pass into the top shell or the bottom shell's features come up to meet them.
+- [x] Palm rest bosses: 5.0 mm outer diameter, 3–5 mm long (varies with the palm rest's curve).
+- [ ] Palm-rest holes, top shell side: measure the holes' diameter and the top shell's thickness at each hole (4, 5, 13, 21, 24), and note which boss length goes with which hole.
 - [x] Palm-rest screws: head 4.2 mm diameter, thread 2.5 mm outer diameter.
 - [x] Palm-rest screws: 6.3 mm long including a 1.5 mm head (4.8 mm shank).
 - [x] Hex-shaped indentations 6, 15 and 19: size, 3.5 mm across the flats, 3.8 mm corner to corner, 2.9 mm deep.
