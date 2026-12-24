@@ -25,7 +25,7 @@ The keys clip into the top shell, so these are the dimensions the wood has to ma
 - [ ] Main case screws: count, length, thread diameter and head diameter (sizes the threaded inserts).
 - [ ] Snap clips or catches on the bottom shell: positions and rough size.
 
-- [ ] Fold out the feet and check that screws 7 and 20 are under them (see `20-bottom-shell-hole-map.jpg`).
+- [x] Screws 7 and 20 are under the fold-out feet.
 - [ ] Counterbored holes A–F in the bottom shell: with the keyboard and palm rest assembled, find what each screw goes into. (They don't line up with the top case's palm-rest holes 4, 5, 13, 21 and 24.)
 
 ## 3. Openings in the top

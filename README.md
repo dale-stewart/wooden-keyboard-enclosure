@@ -175,7 +175,7 @@ From `18-bottom-shell-rim-stitched.jpg` and `19-bottom-shell-outside-stitched.jp
 | F | counterbored | +89.7 | +283.6 |
 
   - **Index pin through-holes:** 6.0 mm across in the scan (for the 5 mm pins). The pins sit in three tidy rows, at X ≈ −39, 0 and +38.
-  - **Screws:** holes about 2.9 mm across. Screws 1 and 25 sit in the oval rubber-foot recesses at the back corners. Screws 7 and 20 aren't visible; they are probably under the fold-out feet, so their positions here are carried over from the top case (`17-…`).
+  - **Screws:** holes about 2.9 mm across. Screws 1 and 25 sit in the oval rubber-foot recesses at the back corners. Screws 7 and 20 are under the fold-out feet (confirmed), so they don't show in the scan; their positions here are carried over from the top case (`17-…`).
   - **Counterbored holes A–F:** six holes with a counterbore, matching the palm-rest screw holes described above. They don't line up with the top case's palm-rest holes 4, 5, 13, 21 and 24, which are 20–30 mm away and five rather than six. Which screws go where still needs checking.
 
 ### Other wide keys
