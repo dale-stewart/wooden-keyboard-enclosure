@@ -27,7 +27,8 @@ The keys clip into the top shell, so these are the dimensions the wood has to ma
 
 - [x] Screws 7 and 20 are under the fold-out feet.
 - [x] Counterbored holes A–F, plus G in the front foot recess across from screw 12, are the 7 palm-rest screws.
-- [ ] Top case holes 4, 5, 13, 21 and 24: they don't line up with the palm-rest screws A–G, so find what fits into them.
+- [x] Top case holes 4, 5, 13, 21 and 24: the palm rest screws to the top shell here, from inside the shell.
+- [ ] Palm-rest screws A–G: what do they thread into (palm rest or top shell), and what passes through the two 9 mm holes in the top case at B and D?
 
 ## 3. Openings in the top
 
