@@ -43,7 +43,7 @@ The keys clip into the top shell, so these are the dimensions the wood has to ma
 
 These no longer need measuring:
 
-- **Palm-rest holes (4, 5, 13, 21, 24):** 6 mm holes, with a pocket underneath to bring the wood down to the original thickness so the palm rest's 5.0 mm bosses reach the bottom shell. The pocket depth is set by test fit.
+- **Palm-rest screws (A–G in `20-…`):** 6 mm holes, with a pocket underneath to bring the wood down to the original thickness so the palm rest's 5.0 mm bosses reach the bottom shell. The pocket depth is set by test fit.
 - **Index pins:** 5 mm pins set in 5.2 mm holes with epoxy, finishing about 0.5 mm short of the bottom of the bottom shell.
 - **Screw boss heights and the boss distances that disagreed:** set by fitting the test piece.
 - **Dome sheet, membrane and PCB clearances, and the dome locator rings:** copy the original top case's underside depths, then check with the test piece.

@@ -205,7 +205,7 @@ From `07-keycaps-underside.jpg` and `08-keycaps-underside-with-space.jpg`. Heigh
   - **Machine both sides:** cut the openings from the top, flip the board onto alignment pins, and pocket the underside so the ledge is left behind.
   - **Laminate two layers:** a thin top plate has the tight openings and forms the ledge, and a thicker layer underneath has larger openings that give the clips room.
 - **Inside corners** are rounded to match the radius of the bit that cuts them. Key openings need small bits, or extra relief cut into the corners.
-- **The original top shell's snap clips and hollow screw bosses won't be copied.** The wood top shell fastens to the plastic bottom shell with the original screws, driven up through the bottom shell into brass threaded inserts in the wood, at the positions of the nine original screw bosses. The eight index pins become pins in the wood, and the five palm-rest holes become through-holes (see [Top case underside](#top-case-underside)). Any snap clips on the bottom shell will need matching catches or clearance pockets in the wood.
+- **The original top shell's snap clips and hollow screw bosses won't be copied.** The wood top shell fastens to the plastic bottom shell with the original screws, driven up through the bottom shell into brass threaded inserts in the wood, at the positions of the nine original screw bosses. The eight index pins become pins in the wood, and the seven palm-rest screws (A–G in the [hole map](#bottom-shell)) get clearance holes for the palm rest's bosses. Any snap clips on the bottom shell will need matching catches or clearance pockets in the wood.
 - **The wave-shaped top surface** will be carved in 3D with ball-end bits.
 
 ### Walnut considerations
