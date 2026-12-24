@@ -5,7 +5,7 @@ Only what's still needed before the wooden enclosure can be modeled. Everything 
 ## Tips
 - Use calipers in millimetres. Photos are only for shapes.
 - For flat parts, use the flatbed scanner (600 dpi, ruler in the scan, white paper on top).
-- Name new photos and scans continuing from `24-…`.
+- Name new photos and scans continuing from `25-…`.
 
 ## 1. Key fit (must be precise)
 
@@ -28,7 +28,8 @@ The keys clip into the top shell, so these are the dimensions the wood has to ma
 - [x] Screws 7 and 20 are under the fold-out feet.
 - [x] Counterbored holes A–F, plus G in the front foot recess across from screw 12, are the 7 palm-rest screws.
 - [x] Top case holes 4, 5, 13, 21 and 24: the palm rest screws to the top shell here, from inside the shell.
-- [ ] Palm-rest screws A–G: the scans suggest they thread into the palm rest's cross-ribbed bosses; confirm, and find what passes through the two 9 mm holes in the top case at B and D.
+- [x] Palm-rest screws A–G thread into the palm rest's tall cross-ribbed bosses.
+- [ ] At B and D, check whether the palm rest's tall bosses pass through the two 9 mm holes in the top case to reach the bottom shell.
 
 ## 3. Openings in the top
 

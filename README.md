@@ -46,6 +46,7 @@ All photos are taken from directly above on a cutting mat with an inch ruler.
 | `21-palm-rest-underside-end-a.jpg` | Palm rest underside, one end (from `img16`, 600 dpi, cropped). |
 | `22-palm-rest-underside-middle.jpg` | Palm rest underside, middle (from `img18`, turned 90° to match, cropped). |
 | `23-palm-rest-underside-end-b.jpg` | Palm rest underside, other end (from `img17`, cropped). Not stitched; see [Palm rest](#palm-rest-underside). |
+| `24-palm-rest-underside-photo.jpg` | Phone photo of the whole palm rest, underside up, at a low angle: shows its curve and the boss heights (the cross-ribbed bosses are tall; the plain ones are short). |
 
 Overall size is roughly 18" × 8", so the top shell fits on the iQ bed in one piece.
 
@@ -188,7 +189,7 @@ From `21-…`, `22-…` and `23-…`:
 
 - **Not stitched.** The palm rest is curved, so it rests on the glass differently in each scan, and the same features land at different spacings (the molded "SB3882-PALMREST" text is about 25% shorter in the middle scan than in `23-…`). The boss positions that matter are already fixed by the holes in the two shells.
 - **Bosses:** about 14 in all. Some have cross-ribs, some are plain.
-- **Which screws go where (likely, not confirmed):** the cross-ribbed bosses come in side-by-side pairs about 24–25 mm apart, the same spacing as the bottom shell's palm-rest screws B and C (24.6 mm) and D and E (24.7 mm). So the A–G screws from the bottom shell probably thread into the palm rest, and the plain bosses take the five screws through the top shell (4, 5, 13, 21, 24).
+- **Which screws go where:** the A–G screws from the bottom shell thread into the palm rest's tall cross-ribbed bosses (confirmed). Those bosses come in side-by-side pairs about 24–25 mm apart, the same spacing as B and C (24.6 mm) and D and E (24.7 mm). The short plain bosses take the five screws through the top shell (4, 5, 13, 21, 24).
 
 ### Other wide keys
 
