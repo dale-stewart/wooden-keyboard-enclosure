@@ -116,7 +116,7 @@ From `13-…`, `14-…` and `15-…`, and the stitched `16-top-case-underside-st
   - **Screw bosses (9): 1, 2, 7, 11, 12, 14, 20, 22, 25.** The screws come up through the bottom shell into these, so the wooden shell needs threaded inserts here. The ones near the back edge (1, 7, 20, 25) sit lower than the others.
   - **Index pins (8): 3, 8, 9, 10, 16, 17, 18, 23.** These locate the top shell on the bottom shell. The wooden shell needs matching pins, for example glued-in brass or hardwood dowels.
   - **Palm-rest holes (5): 4, 5, 13, 21, 24.** A row of holes in the palm-rest part of the top shell that lead to bosses on the palm rest's underside. The wooden shell needs through-holes here.
-  - **Hex-shaped indentations (3): 6, 15, 19.** Recesses, not posts or bosses; purpose unknown.
+  - **Hex-shaped indentations (3): 6, 15, 19.** Recesses, not posts or bosses; purpose unknown. 3.5 mm across the flats and 3.8 mm corner to corner (calipers). A sharp hexagon 3.5 mm across the flats would be 4.04 mm corner to corner, so the corners are probably rounded. That size doesn't match a standard nut (M2 is 4.0 mm across the flats), so they're unlikely to be nut traps.
 
   Caliper distances between them (mm), compared with the scan. Each was measured directly center to center, mostly with the inside jaws and with the centers placed by eye, so each reading is approximate (roughly ±1 mm):
 
