@@ -29,7 +29,7 @@ The keys clip into the top shell, so these are the dimensions the wood has to ma
 - [x] Counterbored holes A–F, plus G in the front foot recess across from screw 12, are the 7 palm-rest screws.
 - [x] Top case holes 4, 5, 13, 21 and 24: the palm rest screws to the top shell here, from inside the shell.
 - [x] Palm-rest screws A–G thread into the palm rest's tall cross-ribbed bosses.
-- [ ] At B and D, check whether the palm rest's tall bosses pass through the two 9 mm holes in the top case to reach the bottom shell.
+- [x] At B and D, the palm rest's tall bosses pass through the two 9 mm holes in the top case.
 
 ## 3. Openings in the top
 
@@ -45,7 +45,7 @@ The keys clip into the top shell, so these are the dimensions the wood has to ma
 
 These no longer need measuring:
 
-- **Palm-rest screws (A–G in `20-…`):** 6 mm holes, with a pocket underneath to bring the wood down to the original thickness so the palm rest's 5.0 mm bosses reach the bottom shell. The pocket depth is set by test fit.
+- **Palm rest:** 9 mm clearance holes at B and D for its tall bosses; counterbored screw holes from underneath at 4, 5, 13, 21 and 24, deep enough that the original screws reach the palm rest's short bosses. Depths are set by test fit.
 - **Index pins:** 5 mm pins set in 5.2 mm holes with epoxy, finishing about 0.5 mm short of the bottom of the bottom shell.
 - **Screw boss heights and the boss distances that disagreed:** set by fitting the test piece.
 - **Dome sheet, membrane and PCB clearances, and the dome locator rings:** copy the original top case's underside depths, then check with the test piece.
