@@ -40,6 +40,8 @@ All photos are taken from directly above on a cutting mat with an inch ruler.
 | `15-top-case-underside-end-b.jpg` | The other end of the case: navigation cluster, Easy-Switch keys and numpad. Scanned with the case turned 180°, overlapping `13-…`. |
 | `16-top-case-underside-stitched.jpg` | `13-…`, `14-…` and `15-…` stitched into one 600 dpi image of the whole top case underside, aligned on the overlaps. |
 | `17-top-case-underside-bosses-numbered.jpg` | `16-…` at half size with the bosses and pins numbered 1–25 and colored by type (red: screw boss; blue: index pin; green: hole to a palm-rest boss; orange: hex-shaped indentation, purpose unknown). The numpad end is at the bottom, the palm-rest edge on the right and the back edge on the left. |
+| `18-bottom-shell-rim-stitched.jpg` | Bottom shell, rim face-down on the scanner with the membrane, dome sheet and PCB in place: two 600 dpi scans (`img10`, `img11`, the second turned 180°) stitched into one. Shows the mating outline, the rim's inner wall, and the screw, pin and palm-rest holes from inside. The back edge is on the left, the palm-rest edge on the right. |
+| `19-bottom-shell-outside-stitched.jpg` | Bottom shell from underneath: two 600 dpi scans (`img12`, `img13`) stitched into one. Shows every hole through the bottom (the screws, the index pins' through-holes and the palm-rest screws), the fold-out feet and the battery cover. Mirror image of `18-…`. |
 
 Overall size is roughly 18" × 8", so the top shell fits on the iQ bed in one piece.
 
@@ -135,6 +137,14 @@ From `13-…`, `14-…` and `15-…`, and the stitched `16-top-case-underside-st
 - **Key guides:** with the keycaps off, each standard key's guide shows from below as an H-shaped opening with a tab on each side. The tabs are probably the catch ledges the keycap clips hook under. Their thickness needs calipers.
 - **Overall length** of the top case in the stitched image: about 428 mm. Stitching can add small errors, so check it with calipers before relying on it.
 - **Stitching:** the three scans were aligned on their overlaps (rotations of 1.6° and 0.05° corrected); the joins show no doubled edges.
+
+### Bottom shell
+
+From `18-bottom-shell-rim-stitched.jpg` and `19-bottom-shell-outside-stitched.jpg`:
+
+- **Length:** about 428 mm in the stitched rim scan, the same as the top case. Both ends of the shell sat against the edge of the scanner glass, so up to about 1 mm may be cut off at each end; check the overall length with a steel rule or tape.
+- **Stitching:** each pair was aligned on its overlap (rotations of 0.35° and 0.05° corrected); the joins show no doubled edges.
+- **Holes through the bottom** (seen in `19-…`): eight larger holes where the 5 mm index pins come through, about nine smaller screw holes for the top shell's screw bosses, and five along the palm-rest edge for the palm-rest screws.
 
 ### Other wide keys
 

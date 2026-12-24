@@ -19,7 +19,8 @@ The keys clip into the top shell, so these are the dimensions the wood has to ma
 
 ## 2. Where the shells meet
 
-- [ ] Trace the bottom shell's top edge on paper at full size, including any lip or step, and scan the tracing in sections.
+- [x] Bottom shell's top edge: scanned rim-down and stitched (`18-…`), plus the outside (`19-…`).
+- [ ] Measure the bottom shell's overall length with a steel rule or tape (both ends touched the scanner's edge, so the scan may be short by up to 1 mm at each end).
 - [ ] Height of the joint line above the table at each corner and the middle of each edge (keyboard assembled).
 - [ ] Main case screws: count, length, thread diameter and head diameter (sizes the threaded inserts).
 - [ ] Snap clips or catches on the bottom shell: positions and rough size.
