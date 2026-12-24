@@ -40,8 +40,9 @@ All photos are taken from directly above on a cutting mat with an inch ruler.
 | `15-top-case-underside-end-b.jpg` | The other end of the case: navigation cluster, Easy-Switch keys and numpad. Scanned with the case turned 180°, overlapping `13-…`. |
 | `16-top-case-underside-stitched.jpg` | `13-…`, `14-…` and `15-…` stitched into one 600 dpi image of the whole top case underside, aligned on the overlaps. |
 | `17-top-case-underside-bosses-numbered.jpg` | `16-…` at half size with the bosses and pins numbered 1–25 and colored by type (red: screw boss; blue: index pin; green: hole to a palm-rest boss; orange: hex-shaped indentation, purpose unknown). The numpad end is at the bottom, the palm-rest edge on the right and the back edge on the left. |
-| `18-bottom-shell-rim-stitched.jpg` | Bottom shell, rim face-down on the scanner with the membrane, dome sheet and PCB in place: two 600 dpi scans (`img10`, `img11`, the second turned 180°) stitched into one. Shows the mating outline, the rim's inner wall, and the screw, pin and palm-rest holes from inside. The back edge is on the left, the palm-rest edge on the right. |
+| `18-bottom-shell-rim-stitched.jpg` | Bottom shell, rim face-down on the scanner with the membrane, dome sheet and PCB in place: four 600 dpi scans stitched into one (`img10` and `img11` for the middle, `img14` and `img15` for the ends, which sat clear of the scanner's edge). Shows the mating outline, the rim's inner wall, and the screw, pin and palm-rest holes from inside. The back edge is on the left, the palm-rest edge on the right. |
 | `19-bottom-shell-outside-stitched.jpg` | Bottom shell from underneath: two 600 dpi scans (`img12`, `img13`) stitched into one. Shows every hole through the bottom (the screws, the index pins' through-holes and the palm-rest screws), the fold-out feet and the battery cover. Mirror image of `18-…`. |
+| `20-bottom-shell-hole-map.jpg` | `19-…` at half size with every hole through the bottom shell labelled: screws (red, numbered as in `17-…`), index pins (blue) and six counterbored holes A–F (orange). |
 
 Overall size is roughly 18" × 8", so the top shell fits on the iQ bed in one piece.
 
@@ -142,9 +143,40 @@ From `13-…`, `14-…` and `15-…`, and the stitched `16-top-case-underside-st
 
 From `18-bottom-shell-rim-stitched.jpg` and `19-bottom-shell-outside-stitched.jpg`:
 
-- **Length: 430.2 mm** (16 15/16", tape measure across the middle). The stitched rim scan gives about 428 mm because both ends sat against the edge of the scanner glass and lost about 1 mm each. Use 430.2 mm for the overall length.
+- **Length: 430.2 mm** (16 15/16", tape measure across the middle). The four-scan rim stitch measures 429.9 mm end to end, so scan and tape agree within 0.3 mm.
 - **Stitching:** each pair was aligned on its overlap (rotations of 0.35° and 0.05° corrected); the joins show no doubled edges.
-- **Holes through the bottom** (seen in `19-…`): eight larger holes where the 5 mm index pins come through, about nine smaller screw holes for the top shell's screw bosses, and five along the palm-rest edge for the palm-rest screws.
+- **Rim:** the end walls show an outer wall and a separate inner lip, so the top shell probably seats on a step.
+- **Hole map** (`20-bottom-shell-hole-map.jpg`), measured from underneath. Origin at index pin 9; **+Y** runs through index pin 17 toward the numpad end; **+X** runs toward the front (palm-rest) edge. Viewed from underneath, so mirror X when working from above. Positions are within about 0.5 mm. `19-…` reads about 1.1 mm short across its join, so holes past the join were moved 1.1 mm in +Y; after that, 8→16 and 10→18 match the calipers (177.2 and 184.4 mm).
+
+| Hole | Type | X (mm) | Y (mm) |
+|---|---|---|---|
+| 1 | screw | -54.3 | -98.1 |
+| 2 | screw | +0.3 | -87.6 |
+| 7 | screw (under foot; position from `17-…`) | -54.7 | -20.5 |
+| 11 | screw | +0.0 | +24.4 |
+| 12 | screw | -39.4 | +93.1 |
+| 14 | screw | -0.0 | +164.4 |
+| 20 | screw (under foot; position from `17-…`) | -53.6 | +205.5 |
+| 22 | screw | +0.9 | +265.0 |
+| 25 | screw | -53.9 | +286.2 |
+| 3 | index pin | +38.0 | -87.5 |
+| 8 | index pin | -39.4 | +7.9 |
+| 9 | index pin (origin) | +0.0 | +0.0 |
+| 10 | index pin | +37.9 | +0.1 |
+| 16 | index pin | -39.1 | +185.1 |
+| 17 | index pin (sets the Y axis) | +0.0 | +184.8 |
+| 18 | index pin | +37.8 | +184.5 |
+| 23 | index pin | +38.6 | +264.6 |
+| A | counterbored | +88.7 | -99.4 |
+| B | counterbored | +77.5 | +0.1 |
+| C | counterbored | +102.1 | +0.2 |
+| D | counterbored | +77.8 | +184.1 |
+| E | counterbored | +102.5 | +184.0 |
+| F | counterbored | +89.7 | +283.6 |
+
+  - **Index pin through-holes:** 6.0 mm across in the scan (for the 5 mm pins). The pins sit in three tidy rows, at X ≈ −39, 0 and +38.
+  - **Screws:** holes about 2.9 mm across. Screws 1 and 25 sit in the oval rubber-foot recesses at the back corners. Screws 7 and 20 aren't visible; they are probably under the fold-out feet, so their positions here are carried over from the top case (`17-…`).
+  - **Counterbored holes A–F:** six holes with a counterbore, matching the palm-rest screw holes described above. They don't line up with the top case's palm-rest holes 4, 5, 13, 21 and 24, which are 20–30 mm away and five rather than six. Which screws go where still needs checking.
 
 ### Other wide keys
 

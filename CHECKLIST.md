@@ -5,7 +5,7 @@ Only what's still needed before the wooden enclosure can be modeled. Everything 
 ## Tips
 - Use calipers in millimetres. Photos are only for shapes.
 - For flat parts, use the flatbed scanner (600 dpi, ruler in the scan, white paper on top).
-- Name new photos and scans continuing from `20-…`.
+- Name new photos and scans continuing from `21-…`.
 
 ## 1. Key fit (must be precise)
 
@@ -24,6 +24,9 @@ The keys clip into the top shell, so these are the dimensions the wood has to ma
 - [ ] Height of the joint line above the table at each corner and the middle of each edge (keyboard assembled).
 - [ ] Main case screws: count, length, thread diameter and head diameter (sizes the threaded inserts).
 - [ ] Snap clips or catches on the bottom shell: positions and rough size.
+
+- [ ] Fold out the feet and check that screws 7 and 20 are under them (see `20-bottom-shell-hole-map.jpg`).
+- [ ] Counterbored holes A–F in the bottom shell: with the keyboard and palm rest assembled, find what each screw goes into. (They don't line up with the top case's palm-rest holes 4, 5, 13, 21 and 24.)
 
 ## 3. Openings in the top
 
