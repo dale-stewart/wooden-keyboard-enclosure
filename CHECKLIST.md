@@ -26,7 +26,8 @@ The keys clip into the top shell, so these are the dimensions the wood has to ma
 - [ ] Snap clips or catches on the bottom shell: positions and rough size.
 
 - [x] Screws 7 and 20 are under the fold-out feet.
-- [ ] Counterbored holes A–F in the bottom shell: with the keyboard and palm rest assembled, find what each screw goes into. (They don't line up with the top case's palm-rest holes 4, 5, 13, 21 and 24.)
+- [x] Counterbored holes A–F, plus G in the front foot recess across from screw 12, are the 7 palm-rest screws.
+- [ ] Top case holes 4, 5, 13, 21 and 24: they don't line up with the palm-rest screws A–G, so find what fits into them.
 
 ## 3. Openings in the top
 
