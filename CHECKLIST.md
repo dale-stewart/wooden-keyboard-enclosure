@@ -5,7 +5,7 @@ Only what's still needed before the wooden enclosure can be modeled. Everything 
 ## Tips
 - Use calipers in millimetres. Photos are only for shapes.
 - For flat parts, use the flatbed scanner (600 dpi, ruler in the scan, white paper on top).
-- Name new photos and scans continuing from `25-…`.
+- Name new photos and scans continuing from `26-…`.
 
 ## 1. Key fit (must be precise)
 

@@ -47,6 +47,7 @@ All photos are taken from directly above on a cutting mat with an inch ruler.
 | `22-palm-rest-underside-middle.jpg` | Palm rest underside, middle (from `img18`, turned 90° to match, cropped). |
 | `23-palm-rest-underside-end-b.jpg` | Palm rest underside, other end (from `img17`, cropped). Not stitched; see [Palm rest](#palm-rest-underside). |
 | `24-palm-rest-underside-photo.jpg` | Phone photo of the whole palm rest, underside up, at a low angle: shows its curve and the boss heights (the cross-ribbed bosses are tall; the plain ones are short). |
+| `25-top-shell-with-palm-rest-stitched.jpg` | Top shell underside with the palm rest screwed on (keycaps off): two 600 dpi scans (`img19`, `img20`, the second turned 180°) stitched into one. Shows where the palm rest sits against the top shell when assembled. Back edge on the left, palm rest on the right, numpad end at the bottom. |
 
 Overall size is roughly 18" × 8", so the top shell fits on the iQ bed in one piece.
 
@@ -140,7 +141,7 @@ From `13-…`, `14-…` and `15-…`, and the stitched `16-top-case-underside-st
   Along the length, the scan's scale is right to within about 0.3%. The exception is 13→24, which crosses the join to the numpad-end scan and suggests about 1.4 mm of stitching error there. Front to back, the calipers read 1–2.4% more than the scan. Each of these pairs runs from a low back-edge screw boss (1, 7, 20) to a palm-rest hole, so the tips sit at different heights: calipers measure the straight-line distance between them, while the scan sees only the flat projection. Since 5→7 and 20→21 run within single scans, a scanner error that size is unlikely. Boss heights will show how much the height difference accounts for. Placing the centers by eye could also account for 1–3 mm, so the three front-to-back pairs should be remeasured with an outside-jaw and an inside-jaw reading each.
 - **Space bar from below:** the stem housing, plus two rectangular slots about 62.8 mm apart, which are the guide sockets seen from below (the top-side scan gave about 62.1 mm). Two small round posts sit about 44 mm apart. The wire retainers are on the top side only.
 - **Key guides:** with the keycaps off, each standard key's guide shows from below as an H-shaped opening with a tab on each side. The tabs are probably the catch ledges the keycap clips hook under. Their thickness needs calipers.
-- **Overall length** of the top case in the stitched image: about 428 mm. The bottom shell measures 430.2 mm with a tape, so the ends of this scan are probably clipped too.
+- **Overall length:** 430.4 mm in `25-…` (top shell with the palm rest on, ends clear of the scanner's edge), matching the bottom shell's 430.2 mm. The 428 mm in `16-…` is short because its ends were clipped.
 - **Stitching:** the three scans were aligned on their overlaps (rotations of 1.6° and 0.05° corrected); the joins show no doubled edges.
 
 ### Bottom shell
