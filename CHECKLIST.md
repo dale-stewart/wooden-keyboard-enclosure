@@ -98,7 +98,7 @@ For one opening of each type (matching the keycap list above):
 - [ ] Index pins: measure each pin's diameter and length, and find the matching sockets in the bottom shell.
 - [ ] Palm-rest holes: measure their diameter, and check how the palm rest's bosses fasten (screws from below?).
 - [x] Hex-shaped indentations 6, 15 and 19: size, 3.5 mm across the flats, 3.8 mm corner to corner, 2.9 mm deep.
-- [ ] Hex-shaped indentations 6, 15 and 19: check whether they go through to the top surface, and see what sits opposite them in the bottom shell when assembled.
+- [x] Hex-shaped indentations 6, 15 and 19: nothing on the bottom shell fits into them, so the wooden shell doesn't need them.
 - [ ] Measure the frame's height above the table at each row, at the left end, middle and right end (the wave curve).
 - [ ] Measure how far a key travels, from rest to bottomed out.
 
