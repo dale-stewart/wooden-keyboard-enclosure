@@ -138,7 +138,7 @@ From `13-…`, `14-…` and `15-…`, and the stitched `16-top-case-underside-st
 
 ### Other wide keys
 
-In the same scans, the openings for **Right Shift, Enter and Backspace** have only a central stem housing: no wire retainers. These keys have no stabilizers. Left Shift and the tall numpad keys weren't in the scan.
+In the same scans, the openings for **Right Shift, Enter and Backspace** have only a central stem housing: no wire retainers. These keys have no stabilizers. **Left Shift, numpad Enter and numpad +** have none either (checked on the keyboard). The space bar is the only key with a stabilizer.
 
 ### Keycap undersides
 

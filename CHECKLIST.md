@@ -16,7 +16,6 @@ The keys clip into the top shell, so these are the dimensions the wood has to ma
 - [ ] Key travel: how far a key moves from rest to bottomed out.
 - [ ] Height of the frame's top surface above the bottom of the bottom shell, at the left end, middle and right end of the front and back key rows (6 points; this gives the wave shape).
 - [ ] Space stabilizer: the frame's wire retainer hooks: the gap the wire sits in and its height above the frame.
-- [ ] Check Left Shift, numpad Enter and numpad + for stabilizer wires (yes or no).
 
 ## 2. Where the shells meet
 
