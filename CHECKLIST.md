@@ -97,7 +97,8 @@ For one opening of each type (matching the keycap list above):
 - [ ] Bosses and pins: with the top case upside down on a flat table, measure the tip height above the table (calipers' depth rod) of every screw boss (1, 2, 7, 11, 12, 14, 20, 22, 25), every index pin (3, 8, 9, 10, 16, 17, 18, 23) and the palm-rest holes' rims (4, 5, 13, 21, 24).
 - [x] Index pins: diameter 5 mm.
 - [x] Index pins: lengths 7.8–8.0 mm near the back edge, 6.0 mm elsewhere; the bottom shell's holes go right through and the pin tips end flush with its bottom.
-- [ ] Index pins: confirm which pins are the 7.8–8.0 mm ones (numbers from `17-…`), and measure the diameter of the bottom shell's holes.
+- [x] Index pins: 8 and 16 are the 7.8–8.0 mm ones.
+- [ ] Index pins: measure the diameter of the bottom shell's holes.
 - [ ] Palm-rest holes: measure their diameter, and check how the palm rest's bosses fasten (screws from below?).
 - [x] Hex-shaped indentations 6, 15 and 19: size, 3.5 mm across the flats, 3.8 mm corner to corner, 2.9 mm deep.
 - [x] Hex-shaped indentations 6, 15 and 19: nothing on the bottom shell fits into them, so the wooden shell doesn't need them.
