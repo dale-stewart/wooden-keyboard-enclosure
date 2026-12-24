@@ -135,14 +135,14 @@ From `13-…`, `14-…` and `15-…`, and the stitched `16-top-case-underside-st
   Along the length, the scan's scale is right to within about 0.3%. The exception is 13→24, which crosses the join to the numpad-end scan and suggests about 1.4 mm of stitching error there. Front to back, the calipers read 1–2.4% more than the scan. Each of these pairs runs from a low back-edge screw boss (1, 7, 20) to a palm-rest hole, so the tips sit at different heights: calipers measure the straight-line distance between them, while the scan sees only the flat projection. Since 5→7 and 20→21 run within single scans, a scanner error that size is unlikely. Boss heights will show how much the height difference accounts for. Placing the centers by eye could also account for 1–3 mm, so the three front-to-back pairs should be remeasured with an outside-jaw and an inside-jaw reading each.
 - **Space bar from below:** the stem housing, plus two rectangular slots about 62.8 mm apart, which are the guide sockets seen from below (the top-side scan gave about 62.1 mm). Two small round posts sit about 44 mm apart. The wire retainers are on the top side only.
 - **Key guides:** with the keycaps off, each standard key's guide shows from below as an H-shaped opening with a tab on each side. The tabs are probably the catch ledges the keycap clips hook under. Their thickness needs calipers.
-- **Overall length** of the top case in the stitched image: about 428 mm. Stitching can add small errors, so check it with calipers before relying on it.
+- **Overall length** of the top case in the stitched image: about 428 mm. The bottom shell measures 430.2 mm with a tape, so the ends of this scan are probably clipped too.
 - **Stitching:** the three scans were aligned on their overlaps (rotations of 1.6° and 0.05° corrected); the joins show no doubled edges.
 
 ### Bottom shell
 
 From `18-bottom-shell-rim-stitched.jpg` and `19-bottom-shell-outside-stitched.jpg`:
 
-- **Length:** about 428 mm in the stitched rim scan, the same as the top case. Both ends of the shell sat against the edge of the scanner glass, so up to about 1 mm may be cut off at each end; check the overall length with a steel rule or tape.
+- **Length: 430.2 mm** (16 15/16", tape measure across the middle). The stitched rim scan gives about 428 mm because both ends sat against the edge of the scanner glass and lost about 1 mm each. Use 430.2 mm for the overall length.
 - **Stitching:** each pair was aligned on its overlap (rotations of 0.35° and 0.05° corrected); the joins show no doubled edges.
 - **Holes through the bottom** (seen in `19-…`): eight larger holes where the 5 mm index pins come through, about nine smaller screw holes for the top shell's screw bosses, and five along the palm-rest edge for the palm-rest screws.
 
