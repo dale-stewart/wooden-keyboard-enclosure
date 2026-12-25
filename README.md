@@ -48,7 +48,7 @@ All photos are taken from directly above on a cutting mat with an inch ruler.
 | `23-palm-rest-underside-end-b.jpg` | Palm rest underside, other end (from `img17`, cropped). Not stitched; see [Palm rest](#palm-rest-underside). |
 | `24-palm-rest-underside-photo.jpg` | Phone photo of the whole palm rest, underside up, at a low angle: shows its curve and the boss heights (the cross-ribbed bosses are tall; the plain ones are short). |
 | `25-top-shell-with-palm-rest-stitched.jpg` | Top shell underside with the palm rest screwed on (keycaps off): two 600 dpi scans (`img19`, `img20`, the second turned 180°) stitched into one. Shows where the palm rest sits against the top shell when assembled. Back edge on the left, palm rest on the right, numpad end at the bottom. |
-| `26-bottom-shell-switch-lights-clips.jpg` | `18-…` at half size with the power switch (S), LEDs (L1, L2, E1–E3), button pads (K1–K5), the rim's clip tabs and hollow boxes (c1–c17) and the U brackets (u1–u6, f1–f3) labelled. Coordinates are in the hole-map frame; see [Switch, lights and clips](#switch-lights-and-clips). |
+| `26-bottom-shell-switch-lights-clips.jpg` | `18-…` at half size with the power switch (S), LEDs (L1, L2, E1–E3), button pads (K1–K3 Easy-Switch, K4 F5, K5 F4), the rim's clip tabs and hollow boxes (c1–c17) and the U brackets (u1–u6, f1–f3) labelled. Coordinates are in the hole-map frame; see [Switch, lights and clips](#switch-lights-and-clips). |
 
 Overall size is roughly 18" × 8", so the top shell fits on the iQ bed in one piece.
 
@@ -197,8 +197,8 @@ Located in the rim scan (`18-…`, from above), then mapped into the hole-map fr
 | K1 / E1 | Easy-Switch button pad / its LED | −44.6 / −45.0 | +213.3 / +206.4 |
 | K2 / E2 | Easy-Switch button pad / its LED | −44.7 / −45.0 | +194.5 / +187.5 |
 | K3 / E3 | Easy-Switch button pad / its LED | −44.7 / −44.7 | +175.4 / +168.6 |
-| K4 | Button pad on a separate membrane tail, no LED | −44.8 | +0.6 |
-| K5 | Button pad on the same tail, no LED | −46.1 | −20.8 |
+| K4 | F5 key pad, on a separate membrane tail | −44.8 | +0.6 |
+| K5 | F4 key pad, on the same tail | −46.1 | −20.8 |
 | c1, c4 | End wall tabs, numpad end | −17.9, +55.0 | +303.5 |
 | c2, c3 | End wall hollow boxes, numpad end | −6.2, +8.0 | +303.5 |
 | c5, c8 | End wall tabs, other end | −18.6, +53.9 | −118.7 |
@@ -214,7 +214,7 @@ Located in the rim scan (`18-…`, from above), then mapped into the hole-map fr
   - **Sizes, from the scan:** end wall tabs about 7 × 2.5 mm; hollow boxes about 5.6 × 2.8 mm (back wall inner boxes about 3 × 7 mm); large U brackets about 8 × 6 mm; small U brackets about 3 × 5 mm; floor brackets about 4.5 × 5 mm, each pair about 12 mm apart.
   - **Clips:** the tabs and hollow boxes along the end and back walls are where the original top case's hooks catch. No clips were found along the front edge. **For the wooden shell:** the 9 screws hold it, so it doesn't need hooks; it only needs pockets so these features don't hit it.
   - **Lights:** the three Easy-Switch LEDs sit about 7 mm from their button pads, in a row near the back at the numpad end. L1 (caps lock) and L2 (battery) sit on the switch board, near the same corner (confirmed).
-  - **K4 and K5** are two extra buttons on their own membrane tail near the back, about 20 mm apart. Which keys they are isn't confirmed.
+  - **K4 and K5** are the F5 and F4 keys (confirmed), on their own membrane tail near the back, about 20 mm apart. They're ordinary keys, so they need no extra openings.
 
 ### Palm rest underside
 

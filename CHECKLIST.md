@@ -35,7 +35,7 @@ The keys clip into the top shell, so these are the dimensions the wood has to ma
 
 - [x] Status light positions: mapped from the scan (`26-…`).
 - [x] L1 is caps lock and L2 is battery.
-- [ ] What keys the button pads K4 and K5 are.
+- [x] K4 is F5 and K5 is F4.
 - [x] Power switch position: mapped (S in `26-…`).
 - [ ] Power switch: whether the original top shell has a slot or opening for it, and where.
 
