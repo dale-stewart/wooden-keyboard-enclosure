@@ -22,7 +22,7 @@ The keys clip into the top shell, so these are the dimensions the wood has to ma
 - [x] Bottom shell's top edge: scanned rim-down and stitched (`18-…`), plus the outside (`19-…`).
 - [x] Bottom shell's overall length: 430.2 mm (16 15/16").
 - [ ] Height of the joint line above the table at each corner and the middle of each edge (keyboard assembled).
-- [ ] Main case screws: count, length, thread diameter and head diameter (sizes the threaded inserts).
+- [x] Main case screws: 9, the same as the palm-rest screws (2.5 mm self-tapping, 4.2 mm head, 6.3 mm long).
 - [x] Snap clips or catches on the bottom shell: mapped from the scan (`26-…`; README, Switch, lights and clips).
 
 - [x] Screws 7 and 20 are under the fold-out feet.
@@ -40,7 +40,7 @@ The keys clip into the top shell, so these are the dimensions the wood has to ma
 - [x] Power switch: reached through a slot in the top case's end wall, by a separate plastic slider (`27-…`).
 - [x] Power switch slider: size from photos (`30-…`, `31-…`), and how the top case holds it (`28-…`, `29-…`).
 - [x] Power switch slot: 5.5 × 3.9 mm with rounded ends; button 3.5 mm; travel 2.0 mm.
-- [ ] Power switch slot: its center's height above the joint line (or above the bottom of the top case's end wall).
+- [x] Power switch slot: center about 2.2 mm above the bottom edge of the end wall, so it's cut as a notch.
 
 ## 4. Tooling
 
