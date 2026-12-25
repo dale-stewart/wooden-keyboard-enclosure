@@ -192,8 +192,8 @@ Located in the rim scan (`18-…`, from above), then mapped into the hole-map fr
 | ID | Feature | X | Y |
 |---|---|---|---|
 | S | Power switch SW1, a slider on its own small board in the back corner at the numpad end; the knob points at the end wall | −46.2 | +298.0 |
-| L2 | LED LD2, on the switch board | −46.2 | +293.7 |
-| L1 | LED LD1 (white), on the switch board | −46.2 | +282.2 |
+| L2 | Battery LED (LD2), on the switch board | −46.2 | +293.7 |
+| L1 | Caps lock LED (LD1, white), on the switch board | −46.2 | +282.2 |
 | K1 / E1 | Easy-Switch button pad / its LED | −44.6 / −45.0 | +213.3 / +206.4 |
 | K2 / E2 | Easy-Switch button pad / its LED | −44.7 / −45.0 | +194.5 / +187.5 |
 | K3 / E3 | Easy-Switch button pad / its LED | −44.7 / −44.7 | +175.4 / +168.6 |
@@ -213,7 +213,7 @@ Located in the rim scan (`18-…`, from above), then mapped into the hole-map fr
 
   - **Sizes, from the scan:** end wall tabs about 7 × 2.5 mm; hollow boxes about 5.6 × 2.8 mm (back wall inner boxes about 3 × 7 mm); large U brackets about 8 × 6 mm; small U brackets about 3 × 5 mm; floor brackets about 4.5 × 5 mm, each pair about 12 mm apart.
   - **Clips:** the tabs and hollow boxes along the end and back walls are where the original top case's hooks catch. No clips were found along the front edge. **For the wooden shell:** the 9 screws hold it, so it doesn't need hooks; it only needs pockets so these features don't hit it.
-  - **Lights:** the three Easy-Switch LEDs sit about 7 mm from their button pads, in a row near the back at the numpad end. L1 and L2 sit on the switch board, near the same corner. Which LED is caps lock and which is battery isn't confirmed.
+  - **Lights:** the three Easy-Switch LEDs sit about 7 mm from their button pads, in a row near the back at the numpad end. L1 (caps lock) and L2 (battery) sit on the switch board, near the same corner (confirmed).
   - **K4 and K5** are two extra buttons on their own membrane tail near the back, about 20 mm apart. Which keys they are isn't confirmed.
 
 ### Palm rest underside
