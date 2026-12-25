@@ -39,7 +39,8 @@ The keys clip into the top shell, so these are the dimensions the wood has to ma
 - [x] Power switch position: mapped (S in `26-…`).
 - [x] Power switch: reached through a slot in the top case's end wall, by a separate plastic slider (`27-…`).
 - [x] Power switch slider: size from photos (`30-…`, `31-…`), and how the top case holds it (`28-…`, `29-…`).
-- [ ] Power switch slot (calipers): length, height, and its center's height above the joint line. Also the slider's travel from off to on.
+- [x] Power switch slot: 5.5 × 3.9 mm with rounded ends; button 3.5 mm; travel 2.0 mm.
+- [ ] Power switch slot: its center's height above the joint line (or above the bottom of the top case's end wall).
 
 ## 4. Tooling
 
