@@ -5,7 +5,7 @@ Only what's still needed before the wooden enclosure can be modeled. Everything 
 ## Tips
 - Use calipers in millimetres. Photos are only for shapes.
 - For flat parts, use the flatbed scanner (600 dpi, ruler in the scan, white paper on top).
-- Name new photos and scans continuing from `28-…`.
+- Name new photos and scans continuing from `32-…`.
 
 ## 1. Key fit (must be precise)
 
@@ -38,7 +38,8 @@ The keys clip into the top shell, so these are the dimensions the wood has to ma
 - [x] K4 is F5 and K5 is F4.
 - [x] Power switch position: mapped (S in `26-…`).
 - [x] Power switch: reached through a slot in the top case's end wall, by a separate plastic slider (`27-…`).
-- [ ] Power switch slider: slot length and height (and its height above the joint line), button diameter, the slider's length, width and thickness, its travel, and how the top case holds and guides it (rails, a channel or clips).
+- [x] Power switch slider: size from photos (`30-…`, `31-…`), and how the top case holds it (`28-…`, `29-…`).
+- [ ] Power switch slot (calipers): length, height, and its center's height above the joint line. Also the slider's travel from off to on.
 
 ## 4. Tooling
 
