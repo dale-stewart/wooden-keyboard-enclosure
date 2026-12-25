@@ -49,6 +49,7 @@ All photos are taken from directly above on a cutting mat with an inch ruler.
 | `24-palm-rest-underside-photo.jpg` | Phone photo of the whole palm rest, underside up, at a low angle: shows its curve and the boss heights (the cross-ribbed bosses are tall; the plain ones are short). |
 | `25-top-shell-with-palm-rest-stitched.jpg` | Top shell underside with the palm rest screwed on (keycaps off): two 600 dpi scans (`img19`, `img20`, the second turned 180°) stitched into one. Shows where the palm rest sits against the top shell when assembled. Back edge on the left, palm rest on the right, numpad end at the bottom. |
 | `26-bottom-shell-switch-lights-clips.jpg` | `18-…` at half size with the power switch (S), LEDs (L1, L2, E1–E3), button pads (K1–K3 Easy-Switch, K4 F5, K5 F4), the rim's clip tabs and hollow boxes (c1–c17) and the U brackets (u1–u6, f1–f3) labelled. Coordinates are in the hole-map frame; see [Switch, lights and clips](#switch-lights-and-clips). |
+| `27-power-switch-slider.jpg` | Phone photo of the top case's end wall at the numpad end, top case upside down: the round power button sticks out through a slot in the end wall. A separate plastic slider inside ties the button to the switch, and its red and green face shows beside the button (red = off). |
 
 Overall size is roughly 18" × 8", so the top shell fits on the iQ bed in one piece.
 
@@ -191,7 +192,7 @@ Located in the rim scan (`18-…`, from above), then mapped into the hole-map fr
 
 | ID | Feature | X | Y |
 |---|---|---|---|
-| S | Power switch SW1, a slider on its own small board in the back corner at the numpad end; the knob points at the end wall | −46.2 | +298.0 |
+| S | Power switch SW1, a slider on its own small board in the back corner at the numpad end; the knob points at the end wall. It's worked through a slot in the top case's end wall by a separate plastic slider (`27-…`). | −46.2 | +298.0 |
 | L2 | Battery LED (LD2), on the switch board | −46.2 | +293.7 |
 | L1 | Caps lock LED (LD1, white), on the switch board | −46.2 | +282.2 |
 | K1 / E1 | Easy-Switch button pad / its LED | −44.6 / −45.0 | +213.3 / +206.4 |
@@ -214,6 +215,7 @@ Located in the rim scan (`18-…`, from above), then mapped into the hole-map fr
   - **Sizes, from the scan:** end wall tabs about 7 × 2.5 mm; hollow boxes about 5.6 × 2.8 mm (back wall inner boxes about 3 × 7 mm); large U brackets about 8 × 6 mm; small U brackets about 3 × 5 mm; floor brackets about 4.5 × 5 mm, each pair about 12 mm apart.
   - **Clips:** the tabs and hollow boxes along the end and back walls are where the original top case's hooks catch. No clips were found along the front edge. **For the wooden shell:** the 9 screws hold it, so it doesn't need hooks; it only needs pockets so these features don't hit it.
   - **Lights:** the three Easy-Switch LEDs sit about 7 mm from their button pads, in a row near the back at the numpad end. L1 (caps lock) and L2 (battery) sit on the switch board, near the same corner (confirmed).
+  - **Power switch:** the top case's end wall has a horizontal slot. A separate plastic slider sits inside the top case: its round button sticks out through the slot, it grips the switch's knob, and its red and green face shows beside the button (red = off, green = on). **For the wooden shell:** cut the slot in the end wall, and a pocket inside that guides the slider and keeps it in line with the switch knob. This needs the slot's size and height, the slider's size and travel, and how the original top case holds it.
   - **K4 and K5** are the F5 and F4 keys (confirmed), on their own membrane tail near the back, about 20 mm apart. They're ordinary keys, so they need no extra openings.
 
 ### Palm rest underside
