@@ -48,6 +48,7 @@ All photos are taken from directly above on a cutting mat with an inch ruler.
 | `23-palm-rest-underside-end-b.jpg` | Palm rest underside, other end (from `img17`, cropped). Not stitched; see [Palm rest](#palm-rest-underside). |
 | `24-palm-rest-underside-photo.jpg` | Phone photo of the whole palm rest, underside up, at a low angle: shows its curve and the boss heights (the cross-ribbed bosses are tall; the plain ones are short). |
 | `25-top-shell-with-palm-rest-stitched.jpg` | Top shell underside with the palm rest screwed on (keycaps off): two 600 dpi scans (`img19`, `img20`, the second turned 180°) stitched into one. Shows where the palm rest sits against the top shell when assembled. Back edge on the left, palm rest on the right, numpad end at the bottom. |
+| `26-bottom-shell-switch-lights-clips.jpg` | `18-…` at half size with the power switch (S), LEDs (L1, L2, E1–E3), button pads (K1–K5), the rim's clip tabs and hollow boxes (c1–c17) and the U brackets (u1–u6, f1–f3) labelled. Coordinates are in the hole-map frame; see [Switch, lights and clips](#switch-lights-and-clips). |
 
 Overall size is roughly 18" × 8", so the top shell fits on the iQ bed in one piece.
 
@@ -183,6 +184,37 @@ From `18-bottom-shell-rim-stitched.jpg` and `19-bottom-shell-outside-stitched.jp
   - **Index pin through-holes:** 6.0 mm across in the scan (for the 5 mm pins). The pins sit in three tidy rows, at X ≈ −39, 0 and +38.
   - **Screws:** holes about 2.9 mm across. Screws 1 and 25 sit in the oval rubber-foot recesses at the back corners. Screws 7 and 20 are under the fold-out feet (confirmed), so they don't show in the scan; their positions here are carried over from the top case (`17-…`).
   - **Palm-rest screws A–G (7):** counterbored holes, 7.6 mm outer diameter with a 5.4 mm counterbore and a 3.4 mm screw hole (calipers); these hold the top shell and palm rest assembly to the bottom shell. G sits in the oval rubber-foot recess on the front edge, directly across from screw 12. Mapped into the top-case scan, B and D fall in two large round holes in the top case (about 9 mm across, not numbered in `17-…`); the palm rest's tall bosses for B and D pass through these holes (confirmed). A, C, E, F and G fall beyond the top case's front edge, under the palm rest. All seven screws thread into the palm rest. **For the wooden shell:** clearance holes about 9 mm across at B and D, and nothing at A, C, E, F and G unless the wood extends past the original front edge.
+
+#### Switch, lights and clips
+
+Located in the rim scan (`18-…`, from above), then mapped into the hole-map frame above (from underneath, mm) by fitting the 17 holes visible in both scans; every fit residual is under 1 mm. Labels as in `26-…`. Heights aren't in the scan.
+
+| ID | Feature | X | Y |
+|---|---|---|---|
+| S | Power switch SW1, a slider on its own small board in the back corner at the numpad end; the knob points at the end wall | −46.2 | +298.0 |
+| L2 | LED LD2, on the switch board | −46.2 | +293.7 |
+| L1 | LED LD1 (white), on the switch board | −46.2 | +282.2 |
+| K1 / E1 | Easy-Switch button pad / its LED | −44.6 / −45.0 | +213.3 / +206.4 |
+| K2 / E2 | Easy-Switch button pad / its LED | −44.7 / −45.0 | +194.5 / +187.5 |
+| K3 / E3 | Easy-Switch button pad / its LED | −44.7 / −44.7 | +175.4 / +168.6 |
+| K4 | Button pad on a separate membrane tail, no LED | −44.8 | +0.6 |
+| K5 | Button pad on the same tail, no LED | −46.1 | −20.8 |
+| c1, c4 | End wall tabs, numpad end | −17.9, +55.0 | +303.5 |
+| c2, c3 | End wall hollow boxes, numpad end | −6.2, +8.0 | +303.5 |
+| c5, c8 | End wall tabs, other end | −18.6, +53.9 | −118.7 |
+| c6, c7 | End wall hollow boxes, other end | −7.1, +7.0 | −118.7 |
+| c9, c10, c11 | Back wall, inner hollow boxes | −52.4, −52.5, −52.9 | +140.5, +95.3, +44.6 |
+| c12, c13, c14 | Back wall, outer tabs | −69.4, −70.0, −72.0 | +128.4, +84.2, +56.0 |
+| c15, c16, c17 | Back wall, outer hollow boxes | −70.4, −71.5, −70.9 | +94.2, +45.0, +19.9 |
+| u1, u2 | Small U brackets near the front corners | +67.5, +66.6 | +298.0, −114.4 |
+| u3, u4 | Small U brackets under the palm rest | +112.5, +112.4 | +36.4, −25.0 |
+| u5, u6 | Large U brackets | +84.5, +84.4 | +120.4, +64.1 |
+| f1, f2, f3 | Pairs of facing U brackets on the floor, through the dome sheet (center of the pair) | +19.8, +12.9, −36.3 | +283.9, −84.9, +113.5 |
+
+  - **Sizes, from the scan:** end wall tabs about 7 × 2.5 mm; hollow boxes about 5.6 × 2.8 mm (back wall inner boxes about 3 × 7 mm); large U brackets about 8 × 6 mm; small U brackets about 3 × 5 mm; floor brackets about 4.5 × 5 mm, each pair about 12 mm apart.
+  - **Clips:** the tabs and hollow boxes along the end and back walls are where the original top case's hooks catch. No clips were found along the front edge. **For the wooden shell:** the 9 screws hold it, so it doesn't need hooks; it only needs pockets so these features don't hit it.
+  - **Lights:** the three Easy-Switch LEDs sit about 7 mm from their button pads, in a row near the back at the numpad end. L1 and L2 sit on the switch board, near the same corner. Which LED is caps lock and which is battery isn't confirmed.
+  - **K4 and K5** are two extra buttons on their own membrane tail near the back, about 20 mm apart. Which keys they are isn't confirmed.
 
 ### Palm rest underside
 

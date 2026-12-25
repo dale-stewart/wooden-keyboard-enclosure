@@ -5,7 +5,7 @@ Only what's still needed before the wooden enclosure can be modeled. Everything 
 ## Tips
 - Use calipers in millimetres. Photos are only for shapes.
 - For flat parts, use the flatbed scanner (600 dpi, ruler in the scan, white paper on top).
-- Name new photos and scans continuing from `26-…`.
+- Name new photos and scans continuing from `27-…`.
 
 ## 1. Key fit (must be precise)
 
@@ -23,7 +23,7 @@ The keys clip into the top shell, so these are the dimensions the wood has to ma
 - [x] Bottom shell's overall length: 430.2 mm (16 15/16").
 - [ ] Height of the joint line above the table at each corner and the middle of each edge (keyboard assembled).
 - [ ] Main case screws: count, length, thread diameter and head diameter (sizes the threaded inserts).
-- [ ] Snap clips or catches on the bottom shell: positions and rough size.
+- [x] Snap clips or catches on the bottom shell: mapped from the scan (`26-…`; README, Switch, lights and clips).
 
 - [x] Screws 7 and 20 are under the fold-out feet.
 - [x] Counterbored holes A–F, plus G in the front foot recess across from screw 12, are the 7 palm-rest screws.
@@ -33,8 +33,10 @@ The keys clip into the top shell, so these are the dimensions the wood has to ma
 
 ## 3. Openings in the top
 
-- [ ] Status lights (Easy-Switch 1/2/3, caps lock, battery): positions and sizes.
-- [ ] Power switch: position, and whether it's reached through the top shell.
+- [x] Status light positions: mapped from the scan (`26-…`).
+- [ ] Which of LEDs L1 and L2 is caps lock and which is battery, and what keys the button pads K4 and K5 are.
+- [x] Power switch position: mapped (S in `26-…`).
+- [ ] Power switch: whether the original top shell has a slot or opening for it, and where.
 
 ## 4. Tooling
 
