@@ -243,12 +243,12 @@ Calipers, measured on the Q key and its opening in the top case.
 | Keycap stem, near the keycap | 6.3 × 8.05 |
 | Across the clips at the end of the stem | 7.55 |
 | Key opening in the top case | 6.5 × 8.3 |
-| Tracks: the opening between them | 5.7 |
-| Track guides: the width inside them | 5.8 |
+| Tongue on the top case | 5.7 wide |
+| Ribs on the keycap stem, inside width | 5.8 |
 
   - **Clearance:** the stem has 0.2 mm of play in the opening one way and 0.25 mm the other.
   - **Clips:** 7.55 mm across the clips is wider than the 6.5 mm side of the opening and narrower than the 8.3 mm side. So the clips must sit on the stem's two 6.3 mm faces, and each hooks about 0.5 mm under the ledge: (7.55 − 6.5) / 2. That 0.5 mm catch is what keeps the key in. In the wood, the ledge edge has to stay crisp, and its thickness has to match the original's.
-  - **Tracks and track guides:** 0.1 mm of clearance, 5.8 − 5.7. Which part carries which isn't confirmed yet.
+  - **Tongue and ribs** (the user believes this is right): the keycap stem has two parallel ribs, 5.8 mm apart on the inside, and a 5.7 mm tongue on the top case slides between them. That leaves 0.1 mm of clearance, which keeps the key from wobbling. **For the wooden shell:** the router leaves the tongue standing as it cuts the opening. Model it at 5.7 mm and tune the width on the test piece; 0.1 mm is about the limit of what walnut and a small bit hold, so expect to sand it to fit.
   - **For the wooden shell:** a 1/16" bit leaves corners with a 0.8 mm radius in the 6.5 × 8.3 opening. If the stem's corners are sharper than that, the opening needs small corner reliefs.
 
 ### Other wide keys
