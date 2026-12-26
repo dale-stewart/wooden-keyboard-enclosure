@@ -246,7 +246,7 @@ Calipers, measured on the Q key and its opening in the top case.
 | Tongues in the opening (two, on opposite sides) | 5.7 wide |
 | Grooves in the stem, between the ribs (two) | 5.8 wide, 1.0 deep |
 | Stem length, inside surface of the keycap to the end of the stem | 12.1 |
-| Clip height (measured 2026-12-26; reference point to be confirmed) | 7.5 |
+| Clip hooks, from the keycap's inside surface down to the hook | 7.5 (so 4.6 above the end of the stem) |
 
   - **Clearance:** the stem has 0.2 mm of play in the opening one way and 0.25 mm the other.
   - **Clips:** 7.55 mm across the clips is wider than the 6.5 mm side of the opening and narrower than the 8.3 mm side. So the clips must sit on the stem's two 6.3 mm faces, and each hooks about 0.5 mm under the ledge: (7.55 − 6.5) / 2. That 0.5 mm catch is what keeps the key in. In the wood, the ledge edge has to stay crisp, and its thickness has to match the original's.
