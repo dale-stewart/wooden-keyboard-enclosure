@@ -246,11 +246,14 @@ Calipers, measured on the Q key and its opening in the top case.
 | Tongues in the opening (two, on opposite sides) | 5.7 wide |
 | Grooves in the stem, between the ribs (two) | 5.8 wide, 1.0 deep |
 | Stem length, inside surface of the keycap to the end of the stem | 12.1 |
+| Ledge thickness at the opening, where the clips hook (best effort) | about 1.0 |
 | Clip hooks, from the keycap's inside surface down to the hook | 7.5 (so 4.6 above the end of the stem) |
 
   - **Clearance:** the stem has 0.2 mm of play in the opening one way and 0.25 mm the other.
   - **Clips:** 7.55 mm across the clips is wider than the 6.5 mm side of the opening and narrower than the 8.3 mm side. So the clips must sit on the stem's two 6.3 mm faces, and each hooks about 0.5 mm under the ledge: (7.55 − 6.5) / 2. That 0.5 mm catch is what keeps the key in. In the wood, the ledge edge has to stay crisp, and its thickness has to match the original's.
   - **Tongues and grooves:** the keycap stem has a groove on each of two opposite faces, formed by a pair of ribs: 5.8 mm wide and 1.0 mm deep. The opening has two tongues, 5.7 mm wide, one riding in each groove. The clips take the stem's 6.3 mm faces, so the grooves are probably on the 8.05 mm faces (not confirmed). That leaves 0.1 mm of clearance, which keeps the key from wobbling. **For the wooden shell:** the router leaves the tongues standing as it cuts the opening, each reaching about 0.9 mm into the opening. Model them at 5.7 mm and tune the width on the test piece; 0.1 mm is about the limit of what walnut and a small bit hold, so expect to sand it to fit.
+  - **Rest position:** at rest the dome pushes the key up until the hooks catch under the ledge. So the keycap's inside surface sits about 7.5 − 1.0 = 6.5 mm above the frame's top surface.
+  - **Ledge in wood:** the walnut will be much thicker than 1.0 mm, so each opening gets a pocket from underneath that leaves a 1.0 mm lip where the clips hook. A 1 mm walnut lip is fragile, especially where it runs across the grain. Wick thin CA glue into the lips to harden them, and check on the test piece that keys snap in without cracking them. If they crack, make the lips 1.2–1.5 mm and see whether the keys still clip in.
   - **For the wooden shell:** a 1/16" bit leaves corners with a 0.8 mm radius in the 6.5 × 8.3 opening. If the stem's corners are sharper than that, the opening needs small corner reliefs.
 
 ### Other wide keys

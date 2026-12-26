@@ -14,7 +14,8 @@ The keys clip into the top shell, so these are the dimensions the wood has to ma
 - [x] Standard keycap (Q): stem 6.3 × 8.05; 7.55 across the clips (about 0.5 mm hook on each side).
 - [x] Standard keycap: stem 12.1 mm long from the keycap's inside surface; clip hooks 7.5 mm below the keycap's inside surface (4.6 mm above the stem's end).
 - [x] Standard key opening (Q): 6.5 × 8.3; two 5.7 mm tongues ride in two 5.8 × 1.0 mm grooves in the stem.
-- [ ] Standard key opening: ledge thickness (top surface down to where the clips hook), and how deep the tongue runs.
+- [x] Ledge thickness: about 1.0 mm.
+- [ ] Tongue length: where the tongues start and end, measured from the top surface.
 - [ ] Key travel: how far a key moves from rest to bottomed out.
 - [ ] Height of the frame's top surface above the bottom of the bottom shell, at the left end, middle and right end of the front and back key rows (6 points; this gives the wave shape).
 - [ ] Space stabilizer: the frame's wire retainer hooks: the gap the wire sits in and its height above the frame.
