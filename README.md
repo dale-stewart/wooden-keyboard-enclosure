@@ -234,6 +234,23 @@ From `21-…`, `22-…` and `23-…`:
 - **Bosses:** about 14 in all. Some have cross-ribs, some are plain.
 - **Which screws go where:** the A–G screws from the bottom shell thread into the palm rest's tall cross-ribbed bosses (confirmed). Those bosses come in side-by-side pairs about 24–25 mm apart, the same spacing as B and C (24.6 mm) and D and E (24.7 mm). The short plain bosses take the five screws through the top shell (4, 5, 13, 21, 24).
 
+### Standard key fit (Q)
+
+Calipers, measured on the Q key and its opening in the top case.
+
+| Part | Size (mm) |
+|---|---|
+| Keycap stem, near the keycap | 6.3 × 8.05 |
+| Across the clips at the end of the stem | 7.55 |
+| Key opening in the top case | 6.5 × 8.3 |
+| Tracks: the opening between them | 5.7 |
+| Track guides: the width inside them | 5.8 |
+
+  - **Clearance:** the stem has 0.2 mm of play in the opening one way and 0.25 mm the other.
+  - **Clips:** 7.55 mm across the clips is wider than the 6.5 mm side of the opening and narrower than the 8.3 mm side. So the clips must sit on the stem's two 6.3 mm faces, and each hooks about 0.5 mm under the ledge: (7.55 − 6.5) / 2. That 0.5 mm catch is what keeps the key in. In the wood, the ledge edge has to stay crisp, and its thickness has to match the original's.
+  - **Tracks and track guides:** 0.1 mm of clearance, 5.8 − 5.7. Which part carries which isn't confirmed yet.
+  - **For the wooden shell:** a 1/16" bit leaves corners with a 0.8 mm radius in the 6.5 × 8.3 opening. If the stem's corners are sharper than that, the opening needs small corner reliefs.
+
 ### Other wide keys
 
 In the same scans, the openings for **Right Shift, Enter and Backspace** have only a central stem housing: no wire retainers. These keys have no stabilizers. **Left Shift, numpad Enter and numpad +** have none either (checked on the keyboard). The space bar is the only key with a stabilizer.

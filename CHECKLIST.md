@@ -11,8 +11,10 @@ Only what's still needed before the wooden enclosure can be modeled. Everything 
 
 The keys clip into the top shell, so these are the dimensions the wood has to match closely. One standard letter key and its opening is enough to start; the other sizes share the same clip design.
 
-- [ ] Standard keycap: stem width, depth and length; each clip's hook overhang, thickness and height above the stem tip.
-- [ ] Standard key opening in the frame: width and length, ledge thickness (what the clips hook under), and guide depth.
+- [x] Standard keycap (Q): stem 6.3 × 8.05; 7.55 across the clips (about 0.5 mm hook on each side).
+- [ ] Standard keycap: stem length below the keycap, and the clip hooks' height above the stem tip.
+- [x] Standard key opening (Q): 6.5 × 8.3; tracks 5.7 apart, guides 5.8 inside.
+- [ ] Standard key opening: ledge thickness (top surface down to where the clips hook), and how deep the tracks and guides run.
 - [ ] Key travel: how far a key moves from rest to bottomed out.
 - [ ] Height of the frame's top surface above the bottom of the bottom shell, at the left end, middle and right end of the front and back key rows (6 points; this gives the wave shape).
 - [ ] Space stabilizer: the frame's wire retainer hooks: the gap the wire sits in and its height above the frame.
