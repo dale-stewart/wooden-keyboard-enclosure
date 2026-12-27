@@ -18,14 +18,14 @@ The keys clip into the top shell, so these are the dimensions the wood has to ma
 - [x] Tongue length: about 6 mm down from the top surface.
 - [x] Key travel: about 6.0 mm by depth rod.
 - [ ] Key travel cross-check: gap between the bottom edge of the Q keycap's skirt and the frame's top surface, key at rest.
-- [ ] Height of the frame's top surface above the bottom of the bottom shell, at the left end, middle and right end of the front and back key rows (6 points; this gives the wave shape).
+- [ ] Height of the frame's top surface above the table, at the left end, middle and right end of the front and back key rows (6 points; this gives the wave shape). Method: plastic top case alone, keys off, right side up on a flat table and weighted so it can't rock; push the depth rod down through each key opening to the table.
 - [ ] Space stabilizer: the frame's wire retainer hooks: the gap the wire sits in and its height above the frame.
 
 ## 2. Where the shells meet
 
 - [x] Bottom shell's top edge: scanned rim-down and stitched (`18-…`), plus the outside (`19-…`).
 - [x] Bottom shell's overall length: 430.2 mm (16 15/16").
-- [ ] Height of the joint line above the table at each corner and the middle of each edge (keyboard assembled).
+- [ ] Height of the joint line: with the top case still in the same position on the table, measure the gap between its bottom edge and the table at each corner and the middle of each edge (0 where it touches).
 - [x] Main case screws: 9, the same as the palm-rest screws (2.5 mm self-tapping, 4.2 mm head, 6.3 mm long).
 - [x] Snap clips or catches on the bottom shell: mapped from the scan (`26-…`; README, Switch, lights and clips).
 
